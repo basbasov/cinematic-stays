@@ -50,3 +50,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/tw/grand-hotel-taipei.html — NOT valid on 2026-11-25: redirects to search results (no direct Booking.com page). Re-check later or find another exact slug.
 - Sources: https://en.wikipedia.org/wiki/Grand_Hotel_(Taipei) ; https://travel.taipei/en/pictorial/article/47941
 - Photo: not checked yet.
+
+## Le Grand Hôtel de Cabourg - MGallery — France
+- Movies: La Boum (1980, per Historic Hotels of America) and Coco Before Chanel (2009, per Ryanair travel guide). Each film has only one source so far; a second source is needed. Proust stayed in room 414 and the hotel inspired the Balbec hotel (French Wikipedia, Historic Hotels).
+- Booking.com: https://www.booking.com/hotel/fr/grand-hotel-cabourg-mgallery.html (verified 2026-11-29)
+- Sources: https://fr.wikipedia.org/wiki/Grand_H%C3%B4tel_de_Cabourg ; https://www.historichotels.org/hotels-resorts/le-grand-hotel-cabourg-mgallery/history.php ; https://www.ryanair.com/try-somewhere-new/fi/en/travel-guides/10-of-europe-s-most-famous-hotels-from-the-movies/
+- Photo: not checked yet.
