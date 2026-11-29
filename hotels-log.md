@@ -225,3 +225,9 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: The St. Regis Rome (The Talented Mr. Ripley; sources name it as Ripley's hotel but almostginger says its interiors were shot at Palazzo Taverna, and no hotel history was confirmed); Gritti Palace Venice (Marriott page ambiguous about any shot at the hotel); Hotel Fanes, Strawberry Hill Jamaica, London Marriott County Hall (single source only, not pursued); Armani Hotel Dubai (already rejected); Juvet (already rejected).
 - Link audit (indexes 50-54): Waldorf Astoria, The Savoy, Hilton London Hyde Park, Esplanade Zagreb — OK. FAILED: Mount Lavinia Hotel (booking.com/hotel/lk/mount-lavinia.html redirects to search results; data.js not edited).
+
+## 2026-11-29 (scheduled run)
+- Added: none. Nothing new passed all checks this run. Articles: 0 hotels lack one. Guide: none (no new topic).
+- Pending: Le Grand Hôtel de Cabourg - MGallery, France (exact Booking.com page grand-hotel-cabourg-mgallery.html opened and verified; film link not confirmed by two sources: Historic Hotels of America names La Boum 1980, Ryanair's travel guide names Coco Before Chanel 2009, neither confirms the other; photo not checked).
+- Rejected: The Headland Hotel Newquay (The Witches 1990; film link is well documented, but no exact Booking.com property page found, only city listings); Hotel degli Orafi Florence (A Room with a View, one travel guide only); Carton House (Leap Year, one source); Budapest Marriott (Munich, one source); Hotel Giraffe NYC (Sex and the City, one 2013 source); Renaissance London Heathrow (Luther, date inconsistent).
+- Link audit (indexes 32-36): The Beverly Hills Hotel, Hôtel de Paris Monte-Carlo, Raffles Singapore, Hôtel Plaza Athénée, Jumeirah Zabeel Saray — all OK.
