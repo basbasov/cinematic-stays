@@ -231,3 +231,9 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: Le Grand Hôtel de Cabourg - MGallery, France (exact Booking.com page grand-hotel-cabourg-mgallery.html opened and verified; film link not confirmed by two sources: Historic Hotels of America names La Boum 1980, Ryanair's travel guide names Coco Before Chanel 2009, neither confirms the other; photo not checked).
 - Rejected: The Headland Hotel Newquay (The Witches 1990; film link is well documented, but no exact Booking.com property page found, only city listings); Hotel degli Orafi Florence (A Room with a View, one travel guide only); Carton House (Leap Year, one source); Budapest Marriott (Munich, one source); Hotel Giraffe NYC (Sex and the City, one 2013 source); Renaissance London Heathrow (Luther, date inconsistent).
 - Link audit (indexes 32-36): The Beverly Hills Hotel, Hôtel de Paris Monte-Carlo, Raffles Singapore, Hôtel Plaza Athénée, Jumeirah Zabeel Saray — all OK.
+
+## 2026-11-30 (scheduled run)
+- Added: none. Nothing new passed all checks this run. Articles: 0 hotels lack one. Guide: none (no new topic).
+- Pending: unchanged.
+- Rejected: Villa Igiea Palermo (Il Gattopardo cast only stayed there; the ball scene was shot at Palazzo Gangi, no filming at the hotel); Lake Lure Inn (Dirty Dancing; no exact Booking.com property page found).
+- Link audit (indexes 37-41): Hotel Sacher, Burgh Island, Rosewood Schloss Fuschl, lebua at State Tower — OK. FAILED: Danubius Hotel Gellért (booking.com/hotel/hu/gellert.html redirects to search results; data.js not edited).
