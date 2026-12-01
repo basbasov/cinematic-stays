@@ -237,3 +237,9 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Villa Igiea Palermo (Il Gattopardo cast only stayed there; the ball scene was shot at Palazzo Gangi, no filming at the hotel); Lake Lure Inn (Dirty Dancing; no exact Booking.com property page found).
 - Link audit (indexes 37-41): Hotel Sacher, Burgh Island, Rosewood Schloss Fuschl, lebua at State Tower — OK. FAILED: Danubius Hotel Gellért (booking.com/hotel/hu/gellert.html redirects to search results; data.js not edited).
+
+## 2026-12-01 (scheduled run)
+- Added: none. Nothing new passed all checks this run. Articles: 0 hotels lack one. Guide: none (no new topic).
+- Pending: unchanged.
+- Rejected: Ashford Castle (The Quiet Man 1951 and Reign are only on Wikipedia, citation-needed tags, and no exact Booking.com page for the castle itself, only The Lodge at Ashford Castle); Hôtel Negresco Nice (Wikipedia names no film or TV production, only an Elton John video).
+- Link audit (indexes 42-46): Biltmore Miami Coral Gables, Palácio Estoril, Gran Hotel Ciudad de México, Hotel María Cristina, Sunset Tower — all OK.
