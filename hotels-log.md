@@ -243,3 +243,11 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Ashford Castle (The Quiet Man 1951 and Reign are only on Wikipedia, citation-needed tags, and no exact Booking.com page for the castle itself, only The Lodge at Ashford Castle); Hôtel Negresco Nice (Wikipedia names no film or TV production, only an Elton John video).
 - Link audit (indexes 42-46): Biltmore Miami Coral Gables, Palácio Estoril, Gran Hotel Ciudad de México, Hotel María Cristina, Sunset Tower — all OK.
+
+## 2026-12-02 (scheduled run)
+- Added Hilton Chicago (Home Alone 2: Lost in New York, The Fugitive, My Best Friend's Wedding) — photo Paul R. Burley, CC BY-SA 4.0. Confirmed by Wikipedia, the Chicago History Museum (Kevin's penthouse suite) and Hilton's movie-history page; exact Booking.com page (hilton-chicago.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Added Fairmont Copley Plaza, Boston (The Boondock Saints, The Firm) — photo ajay_suresh, CC BY 4.0. Confirmed by Wikipedia, movie-locations.com and sceen-it; exact Booking.com page (fairmont-copley-plaza.html) opened and verified.
+- Articles written: Hilton Chicago, Fairmont Copley Plaza (new). 0 hotels still lack an article.
+- Guide written: "Home Alone 2 Hotels: Where It Was Filmed" (The Plaza, Hilton Chicago).
+- Pending: unchanged. Rejected: Omni William Penn Pittsburgh (no film or TV appearance on Wikipedia); Hilton Hawaiian Village (Wikipedia: Elvis only stayed there during Blue Hawaii; Hawaiian Eye only second-unit footage); Omni Royal Orleans, Hotel Chelsea (already rejected earlier).
+- Link audit (indexes 47-51): Regina Louvre, King David Jerusalem, Waldorf Astoria — OK. FAILED: Hôtel Raphael (booking.com/hotel/fr/raphael.html redirects to search results) and Mount Lavinia Hotel (booking.com/hotel/lk/mount-lavinia.html redirects to search results); data.js not edited.
