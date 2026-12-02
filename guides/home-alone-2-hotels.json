@@ -1,0 +1,24 @@
+{
+  "type": "movie",
+  "title": "Home Alone 2 Hotels: Where It Was Filmed",
+  "description": "Two real hotels from Home Alone 2: Lost in New York, The Plaza in Manhattan and the Hilton Chicago, where Kevin's penthouse was filmed.",
+  "h1": "Home Alone 2 hotels: where it was filmed",
+  "intro": "Kevin McCallister's New York adventure in 1992 was set at The Plaza, but not every hotel scene was shot there. Two real hotels share the credit, and both take bookings today.",
+  "hotels": [
+    {
+      "id": "plaza-nyc",
+      "note": "Wikipedia describes the film as partially set in The Plaza, and the Chicago History Museum says the New York hotel was represented by its lobby and exterior."
+    },
+    {
+      "id": "hilton-chicago",
+      "note": "The Chicago History Museum says Kevin's penthouse suite was filmed at the Hilton Chicago, not in New York."
+    }
+  ],
+  "outro": "The two hotels are about 800 miles apart, so it takes a road trip to see both. The Plaza is on Fifth Avenue by Central Park, and the Hilton Chicago faces Grant Park on South Michigan Avenue.",
+  "updated": "2026-12-02",
+  "sources": [
+    "https://www.chicagohistory.org/home-alone-2-new-york-via-chicago/",
+    "https://en.wikipedia.org/wiki/Plaza_Hotel",
+    "https://en.wikipedia.org/wiki/Hilton_Chicago"
+  ]
+}
