@@ -251,3 +251,9 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Guide written: "Home Alone 2 Hotels: Where It Was Filmed" (The Plaza, Hilton Chicago).
 - Pending: unchanged. Rejected: Omni William Penn Pittsburgh (no film or TV appearance on Wikipedia); Hilton Hawaiian Village (Wikipedia: Elvis only stayed there during Blue Hawaii; Hawaiian Eye only second-unit footage); Omni Royal Orleans, Hotel Chelsea (already rejected earlier).
 - Link audit (indexes 47-51): Regina Louvre, King David Jerusalem, Waldorf Astoria — OK. FAILED: Hôtel Raphael (booking.com/hotel/fr/raphael.html redirects to search results) and Mount Lavinia Hotel (booking.com/hotel/lk/mount-lavinia.html redirects to search results); data.js not edited.
+
+## 2026-12-03 (scheduled run)
+- Added: none. Nothing new passed all checks this run. Articles: 0 hotels lack one. Guide: none (no new topic).
+- Pending: unchanged.
+- Rejected: Hotel Bellevue des Alpes, Kleine Scheidegg (The Eiger Sanction 1975 per Wikipedia, but no exact Booking.com property page found, only Kleine Scheidegg listings); Four Seasons Resort Koh Samui (White Lotus S3; exact Booking.com page exists but no hotel photo on Commons); Rosewood Phuket (not confirmed as a White Lotus location; no Commons photo); Villa d'Este Cernobbio (Wikipedia names only The Pleasure Garden 1925 on the grounds, single source); Belmond Splendido, Hôtel de Crillon, Mission Inn Riverside, Hotel Bel-Air, Reid's Palace (Wikipedia names no film or TV show filmed there).
+- Link audit (indexes 6-10): Park Hyatt Tokyo, Fairmont Banff Springs, Fairmont Le Château Frontenac, The Biltmore Los Angeles — OK. FAILED: Timberline Lodge (booking.com/hotel/us/timberline-lodge.html redirects to search results); data.js not edited.
