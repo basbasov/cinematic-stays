@@ -257,3 +257,10 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Hotel Bellevue des Alpes, Kleine Scheidegg (The Eiger Sanction 1975 per Wikipedia, but no exact Booking.com property page found, only Kleine Scheidegg listings); Four Seasons Resort Koh Samui (White Lotus S3; exact Booking.com page exists but no hotel photo on Commons); Rosewood Phuket (not confirmed as a White Lotus location; no Commons photo); Villa d'Este Cernobbio (Wikipedia names only The Pleasure Garden 1925 on the grounds, single source); Belmond Splendido, Hôtel de Crillon, Mission Inn Riverside, Hotel Bel-Air, Reid's Palace (Wikipedia names no film or TV show filmed there).
 - Link audit (indexes 6-10): Park Hyatt Tokyo, Fairmont Banff Springs, Fairmont Le Château Frontenac, The Biltmore Los Angeles — OK. FAILED: Timberline Lodge (booking.com/hotel/us/timberline-lodge.html redirects to search results); data.js not edited.
+
+## 2026-12-04 (scheduled run)
+- Added Fairmont Hotel Vancouver (The Suite Life of Zack & Cody, exterior of the Tipton Hotel) — photo Adam Jones, CC BY-SA 2.0. Confirmed by Wikipedia (hotel and show pages), Narcity and Historic Hotels of America; exact Booking.com page (fairmont-vancouver.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Fairmont Hotel Vancouver (new). 0 hotels still lack an article. Guide: none (no new topic).
+- Pending: unchanged.
+- Rejected: Hawthorne Hotel Salem, Jekyll Island Club Resort, Arizona Biltmore (Wikipedia names no film or TV shoot there; Historic Hotels lists only); Union League Club Chicago (private club).
+- Link audit (indexes 11-15): Hollywood Roosevelt, Chateau Marmont, The Stanley Hotel, Peabody Memphis, Willard InterContinental — all OK.
