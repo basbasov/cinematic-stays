@@ -264,3 +264,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Hawthorne Hotel Salem, Jekyll Island Club Resort, Arizona Biltmore (Wikipedia names no film or TV shoot there; Historic Hotels lists only); Union League Club Chicago (private club).
 - Link audit (indexes 11-15): Hollywood Roosevelt, Chateau Marmont, The Stanley Hotel, Peabody Memphis, Willard InterContinental — all OK.
+
+## 2026-12-05 (scheduled run)
+- Added San Domenico Palace, Taormina (The White Lotus season 2) — photo Bernard Gagnon, CC BY 4.0. Confirmed by Wikipedia (season 2 page) and Frommer's; history from Four Seasons press page and italia.it; exact Booking.com page (san-domenico-palace.html) opened and verified. Moved out of pending.
+- Added Rambagh Palace, Jaipur (Lamhe, 1991) — photo Sunnya343, CC BY-SA 4.0. Confirmed by Wikipedia and Culture Trip; exact Booking.com page (rambagh-palace.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: San Domenico Palace, Rambagh Palace (new). 0 hotels still lack an article.
+- Guide written: "Palace Hotels in India From Famous Films" (Taj Lake Palace, Taj Mahal Palace, Rambagh Palace).
+- Pending: added The Crown, Amersham (Four Weddings and a Funeral; Booking page verified, no usable exterior photo). San Domenico Palace removed (now added).
+- Rejected: Hôtel du Cap-Eden-Roc (Under the Cherry Moon only on Wikipedia, no exact Booking.com page checked); Succession Italy locations (private villas, not hotels).
+- Link audit (indexes 23-27): Hotel Windsor, Copacabana Palace, Çırağan Palace, Gstaad Palace — OK. Old Cataract Aswan — page loads with the right title but Booking redirected to a different slug (old-cataract-aswan-operated-by-mandarin-oriental.html); data.js not edited.
