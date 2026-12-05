@@ -1308,6 +1308,23 @@ const HOTELS = [
     photoCredit: "ajay_suresh (Wikimedia Commons, CC BY 4.0)",
     photoGradient: "linear-gradient(135deg,#a0714f,#5a3a2a)",
   },
+  {
+    id: "fairmont-hotel-vancouver",
+    name: "Fairmont Hotel Vancouver",
+    city: "Vancouver",
+    cityEmoji: "🍁",
+    country: "Canada",
+    genre: "Comedy",
+    genreEmoji: "😂",
+    era: "2000s",
+    movies: ["The Suite Life of Zack & Cody"],
+    scene: "The hotel's exterior plays the fictional Tipton Hotel in the Disney Channel series The Suite Life of Zack & Cody, where twins Zack and Cody live. Interior scenes were filmed at a Los Angeles studio.",
+    story: "The current building on West Georgia Street opened in May 1939 after construction dragged on through the Great Depression. Designed to resemble a French Renaissance chateau, it later hosted King George VI and Queen Elizabeth during a royal tour of Canada.",
+    bookingUrl: "https://www.booking.com/hotel/ca/fairmont-vancouver.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/3/38/Facade_of_Hotel_Vancouver_-_Vancouver_-_BC_-_Canada_%2837269677994%29_%282%29.jpg",
+    photoCredit: "Adam Jones (Wikimedia Commons, CC BY-SA 2.0)",
+    photoGradient: "linear-gradient(135deg,#4aa59a,#245c63)",
+  },
 ];
 
 /* NOTES FOR LATER:
