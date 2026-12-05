@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "Palace Hotels in India From Famous Films",
+  "description": "Three real Indian hotels seen on screen: the Taj Lake Palace in Octopussy, the Taj Mahal Palace in Hotel Mumbai and Rambagh Palace in Lamhe.",
+  "h1": "Real Indian hotels from the movies",
+  "intro": "India's grand palace hotels have been used as locations by Hollywood and Bollywood alike. These three can all be booked today.",
+  "hotels": [
+    {
+      "id": "taj-lake-palace-udaipur",
+      "note": "The white marble palace on Lake Pichola was the home of the title character in the 1983 James Bond film Octopussy. Taj Hotels took over its management in 1971."
+    },
+    {
+      "id": "taj-mahal-palace-mumbai",
+      "note": "Opened in 1903 by Jamsetji Tata, the hotel is the subject of the 2018 film Hotel Mumbai with Dev Patel and Armie Hammer. Christopher Nolan's Tenet (2020) also filmed scenes here."
+    },
+    {
+      "id": "rambagh-palace-jaipur",
+      "note": "Once the residence of the Maharaja of Jaipur, the palace plays a haveli in the 1991 Bollywood romance Lamhe, starring Anil Kapoor and Sridevi."
+    }
+  ],
+  "outro": "Each hotel was a royal or landmark building before it welcomed paying guests, so staying there feels close to stepping into a film set.",
+  "updated": "2026-12-05",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Palace",
+    "https://en.wikipedia.org/wiki/Taj_Mahal_Palace_Hotel",
+    "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
+    "https://theculturetrip.com/asia/india/articles/19-hindi-movies-to-watch-before-you-visit-jaipur"
+  ]
+}
