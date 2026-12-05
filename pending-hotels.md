@@ -10,13 +10,6 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Photo: no clearly licensed exterior. Commons candidates "Langham los angeles.jpg" (CC BY-SA 3.0, uploader OhanaUnited, author field says the hotel itself) and "The langham.jpg" (CC BY-SA 3.0, uploaded by Langhamhotelsinternational). Author/permission needs a human check. The HABS files show the demolished original building, so do not use them.
 
 
-## San Domenico Palace, Taormina — Italy
-- Movies: The White Lotus season 2 (2022), main location.
-- Scene: the hotel stands in for the White Lotus resort in Sicily.
-- Booking.com: https://www.booking.com/hotel/it/san-domenico-palace.html (verified 2026-11-17)
-- Sources: https://en.wikipedia.org/wiki/The_White_Lotus_season_2 ; https://www.frommers.com/blogs/passportable/blog_posts/the-lavish-italian-hotel-where-the-second-season-of-the-white-lotus-was-filmed
-- Photo: need a clear exterior. Candidate "Hotel San Domenico-Taormina-Sicilia-Italy - Creative Commons by gnuckx (3666625285).jpg" (CC BY 2.0, gnuckx, 1920 px) shows the garden with the building behind; also check Commons category "Hotel San Domenico (Taormina) - Facade".
-
 ## Four Seasons Resort Maui at Wailea — USA
 - Movies: The White Lotus season 1 (2020).
 - Scene: the resort is the filming location of season 1, including the adult pool.
@@ -56,3 +49,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/fr/grand-hotel-cabourg-mgallery.html (verified 2026-11-29)
 - Sources: https://fr.wikipedia.org/wiki/Grand_H%C3%B4tel_de_Cabourg ; https://www.historichotels.org/hotels-resorts/le-grand-hotel-cabourg-mgallery/history.php ; https://www.ryanair.com/try-somewhere-new/fi/en/travel-guides/10-of-europe-s-most-famous-hotels-from-the-movies/
 - Photo: not checked yet.
+
+## The Crown, Amersham — United Kingdom
+- Movies: Four Weddings and a Funeral (1994); Wikipedia says the hotel's Queen Elizabeth I suite hosts Carrie and Charlie's first night together, movie-locations.com says the hotel's interior is the film's "Jolly Boatman" pub and Room 101 has the film's four-poster bed. The two sources differ on which rooms, so confirm the details before writing.
+- Booking.com: https://www.booking.com/hotel/gb/thecrown.html (verified 2026-12-05, title "The Crown, Amersham")
+- Sources: https://en.wikipedia.org/wiki/The_Crown_(hotel) ; https://movie-locations.com/movies/f/Four-Weddings-And-A-Funeral.php
+- Photo: Commons category "The Crown, Amersham" only has "The Crown Hotel, Old Amersham - geograph.org.uk - 6131975.jpg" (JThomas, CC BY-SA 2.0, but only 800 px wide) and a courtyard photo. "Amersham High Street, The Crown Hotel - geograph.org.uk - 8151369.jpg" (Michael Garlick, CC BY-SA 2.0, 6386 px) turned out to be a courtyard passage, not an exterior. Needs a clear exterior of at least 1000 px.
