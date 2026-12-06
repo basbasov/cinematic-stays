@@ -1,0 +1,24 @@
+{
+  "type": "movie",
+  "title": "Poirot Hotels: Where It Was Filmed",
+  "description": "Two real British seaside hotels from Agatha Christie's Poirot: Burgh Island Hotel in Devon and The Midland in Morecambe, both open to guests.",
+  "h1": "Real hotels from Agatha Christie's Poirot",
+  "intro": "The long-running TV series Agatha Christie's Poirot, starring David Suchet, often filmed at real hotels. Two Art Deco seaside hotels on the British coast can still be booked today.",
+  "hotels": [
+    {
+      "id": "burgh-island-hotel",
+      "note": "The island hotel in Devon opened in 1929, and the 2001 Poirot TV adaptation of Evil Under the Sun used the island as a filming location."
+    },
+    {
+      "id": "midland-hotel-morecambe",
+      "note": "The Midland in Morecambe opened in 1933 and was used for the Poirot episode Double Sin, where it plays the seaside hotel Poirot stays in."
+    }
+  ],
+  "outro": "Both hotels date from the same Art Deco era as the stories, which helps explain why the series chose them.",
+  "updated": "2026-12-06",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Burgh_Island_Hotel",
+    "https://en.wikipedia.org/wiki/Midland_Hotel,_Morecambe",
+    "https://www.waymarking.com/waymarks/WMCF34_Midland_Hotel_Morecambe_Lancs_UK_Poirot_Double_Sin_1990"
+  ]
+}
