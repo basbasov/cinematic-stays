@@ -273,3 +273,11 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added The Crown, Amersham (Four Weddings and a Funeral; Booking page verified, no usable exterior photo). San Domenico Palace removed (now added).
 - Rejected: Hôtel du Cap-Eden-Roc (Under the Cherry Moon only on Wikipedia, no exact Booking.com page checked); Succession Italy locations (private villas, not hotels).
 - Link audit (indexes 23-27): Hotel Windsor, Copacabana Palace, Çırağan Palace, Gstaad Palace — OK. Old Cataract Aswan — page loads with the right title but Booking redirected to a different slug (old-cataract-aswan-operated-by-mandarin-oriental.html); data.js not edited.
+
+## 2026-12-06 (scheduled run)
+- Added The Midland, Morecambe (Agatha Christie's Poirot, episode Double Sin, 1990) — photo Immanuel Giel, Public domain. Confirmed by Wikipedia and Waymarking; history from Wikipedia; exact Booking.com page (midland-morecombe.html, title "The Midland, Morecambe") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The Midland, Morecambe (new). 0 hotels still lack an article.
+- Guide written: "Poirot Hotels: Where It Was Filmed" (Burgh Island Hotel, The Midland Morecambe).
+- Pending: unchanged.
+- Rejected: Grand Hotel Eastbourne (Wikipedia and Visit Eastbourne name no film or TV show filmed there).
+- Link audit (indexes 6-10): Park Hyatt Tokyo, Fairmont Banff Springs, Fairmont Le Château Frontenac, The Biltmore Los Angeles — OK. FAILED: Timberline Lodge (booking.com/hotel/us/timberline-lodge.html redirects to search results); data.js not edited.
