@@ -1359,6 +1359,23 @@ const HOTELS = [
     photoCredit: "Sunnya343 (Wikimedia Commons, CC BY-SA 4.0)",
     photoGradient: "linear-gradient(135deg,#e5b25d,#b5523b)",
   },
+  {
+    id: "midland-hotel-morecambe",
+    name: "The Midland, Morecambe",
+    city: "Morecambe, Lancashire",
+    cityEmoji: "🌊",
+    country: "United Kingdom",
+    genre: "Crime",
+    genreEmoji: "🔍",
+    era: "1990s",
+    movies: ["Agatha Christie's Poirot (Double Sin)"],
+    scene: "In the 1990 Agatha Christie's Poirot episode Double Sin, the seaside hotel where Hercule Poirot stays is the Midland Hotel in Morecambe.",
+    story: "Built by the London, Midland and Scottish Railway to the design of Oliver Hill, the Art Deco hotel opened in July 1933 with sculpture by Eric Gill and a mural by Eric Ravilious. It served as a hospital during the Second World War, and a restoration led by Urban Splash reopened it in 2008.",
+    bookingUrl: "https://www.booking.com/hotel/gb/midland-morecombe.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Midland_Hotel_Morecambe_01.jpg",
+    photoCredit: "Immanuel Giel (Wikimedia Commons, Public domain)",
+    photoGradient: "linear-gradient(135deg,#6fa8c7,#35567a)",
+  },
 ];
 
 /* NOTES FOR LATER:
