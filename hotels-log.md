@@ -281,3 +281,10 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Grand Hotel Eastbourne (Wikipedia and Visit Eastbourne name no film or TV show filmed there).
 - Link audit (indexes 6-10): Park Hyatt Tokyo, Fairmont Banff Springs, Fairmont Le Château Frontenac, The Biltmore Los Angeles — OK. FAILED: Timberline Lodge (booking.com/hotel/us/timberline-lodge.html redirects to search results); data.js not edited.
+
+## 2026-12-07 (scheduled run)
+- Added Cliveden House, Taplow (Help! 1965, also Made of Honor 2008 and Sherlock Holmes 2009) — photo Martinvl, CC BY-SA 4.0. Confirmed by Beatles Bible, movie-locations.com, Wikipedia and the hotel's history page; exact Booking.com page (cliveden-taplow.html, title "Cliveden House, Taplow") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Cliveden House (new). 0 hotels still lack an article. Guide: none (no new topic).
+- Pending: added The Empire Hotel, New York (Gossip Girl; Booking page verified, no usable exterior photo on Commons) and Stoke Park, Stoke Poges (Goldfinger; no direct Booking.com page).
+- Rejected: River Street Inn Savannah (Wikipedia names no film or TV show); Hermitage Hotel Nashville (Wikipedia names no film or TV show, only a citation-needed music-video claim); Grand Hotel Stockholm, The Beverly Hilton, Culver Hotel, Hotel Valley Ho (film links too thin or not confirmed by two sources); Grand Hotel Campo dei Fiori (closed).
+- Link audit (indexes 67-71): Salish Lodge, The Langham London, Hotel New Otani Tokyo, The Dolder Grand, Hilton Chicago — all OK.
