@@ -1376,6 +1376,23 @@ const HOTELS = [
     photoCredit: "Immanuel Giel (Wikimedia Commons, Public domain)",
     photoGradient: "linear-gradient(135deg,#6fa8c7,#35567a)",
   },
+  {
+    id: "cliveden-house-taplow",
+    name: "Cliveden House",
+    city: "Taplow, Buckinghamshire",
+    cityEmoji: "🏰",
+    country: "United Kingdom",
+    genre: "Comedy",
+    genreEmoji: "😂",
+    era: "1960s",
+    movies: ["Help!", "Made of Honor", "Sherlock Holmes"],
+    scene: "In the Beatles film Help! (1965), Cliveden House stands in for Buckingham Palace, and the band filmed a card game there. It later appeared in Made of Honor (2008) and Sherlock Holmes (2009).",
+    story: "The Duke of Buckingham built the first house on this Thames-side estate in 1666, and Charles Barry's Italianate mansion was finished in 1851 after fire. The Astor family owned it from 1893, and the 1961 Profumo affair began beside its pool. It opened as a luxury hotel in the 1980s.",
+    bookingUrl: "https://www.booking.com/hotel/gb/cliveden-taplow.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/4/41/Cliveden_from_Dukes_Statue.jpg",
+    photoCredit: "Martinvl (Wikimedia Commons, CC BY-SA 4.0)",
+    photoGradient: "linear-gradient(135deg,#8aa87a,#4a6b45)",
+  },
 ];
 
 /* NOTES FOR LATER:
