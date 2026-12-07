@@ -55,3 +55,16 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/gb/thecrown.html (verified 2026-12-05, title "The Crown, Amersham")
 - Sources: https://en.wikipedia.org/wiki/The_Crown_(hotel) ; https://movie-locations.com/movies/f/Four-Weddings-And-A-Funeral.php
 - Photo: Commons category "The Crown, Amersham" only has "The Crown Hotel, Old Amersham - geograph.org.uk - 6131975.jpg" (JThomas, CC BY-SA 2.0, but only 800 px wide) and a courtyard photo. "Amersham High Street, The Crown Hotel - geograph.org.uk - 8151369.jpg" (Michael Garlick, CC BY-SA 2.0, 6386 px) turned out to be a courtyard passage, not an exterior. Needs a clear exterior of at least 1000 px.
+
+
+## The Empire Hotel, New York — USA
+- Movies: Gossip Girl (2007-2012; Chuck Bass buys the hotel in season 3, establishing shots and on-location shoots); Wikipedia also lists Power and Dexter: Resurrection.
+- Booking.com: https://www.booking.com/hotel/us/the-empire.html (verified 2026-12-07, title "The Empire Hotel New York")
+- Sources: https://en.wikipedia.org/wiki/The_Empire_Hotel_(New_York_City) ; https://iamnotastalker.com/2017/08/30/the-empire-hotel-from-gossip-girl ; https://www.bustle.com/p/15-gossip-girl-filming-locations-in-new-york-city-that-you-can-actually-visit-in-real-life-15647196
+- Photo: Commons only has "EMPIRE-003.jpg" (Purplebubblee, CC BY-SA 3.0, 1000x597), which shows only the rooftop sign, not a clear exterior. Needs a proper exterior photo.
+
+## Stoke Park, Stoke Poges — United Kingdom
+- Movies: Goldfinger (1964, golf match; clubhouse scene with Oddjob), Tomorrow Never Dies (1997), Bridget Jones's Diary (2001), Layer Cake (2004).
+- Booking.com: https://www.booking.com/hotel/gb/stoke-park.html — NOT valid on 2026-12-07: redirects to search results (no direct Booking.com page). Re-check later.
+- Sources: https://en.wikipedia.org/wiki/Stoke_Park,_Buckinghamshire ; https://movie-locations.com/movies/g/Goldfinger.php
+- Photo: not checked yet.
