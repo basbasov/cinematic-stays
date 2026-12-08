@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "British TV Detective Hotels You Can Book",
+  "description": "Three real British hotels from classic TV detective series: Burgh Island and The Midland from Poirot, and The Randolph in Oxford from Inspector Morse.",
+  "h1": "Real hotels from British TV detective series",
+  "intro": "British crime television loves a grand hotel, and three of them are still open to guests. Two appeared in Agatha Christie's Poirot and one is a regular haunt of Inspector Morse.",
+  "hotels": [
+    {
+      "id": "burgh-island-hotel",
+      "note": "The island hotel in Devon opened in 1929, and the 2001 Poirot TV adaptation of Evil Under the Sun used the island as a filming location."
+    },
+    {
+      "id": "midland-hotel-morecambe",
+      "note": "The Midland in Morecambe opened in 1933 and was used for the Poirot episode Double Sin, where it plays the seaside hotel Poirot stays in."
+    },
+    {
+      "id": "randolph-hotel-oxford",
+      "note": "The Randolph in Oxford opened in 1866 and featured in Inspector Morse several times, including the episode The Wolvercote Tongue. Its bar was renamed the Morse Bar in 2001."
+    }
+  ],
+  "outro": "Together they cover a Devon island, a Lancashire seafront and an Oxford city street, so there is a detective setting for most kinds of trip.",
+  "updated": "2026-12-08",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Randolph_Hotel,_Oxford",
+    "https://famoushotels.org/hotels/the-randolph",
+    "https://en.wikipedia.org/wiki/Burgh_Island_Hotel",
+    "https://en.wikipedia.org/wiki/Midland_Hotel,_Morecambe"
+  ]
+}
