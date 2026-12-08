@@ -288,3 +288,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added The Empire Hotel, New York (Gossip Girl; Booking page verified, no usable exterior photo on Commons) and Stoke Park, Stoke Poges (Goldfinger; no direct Booking.com page).
 - Rejected: River Street Inn Savannah (Wikipedia names no film or TV show); Hermitage Hotel Nashville (Wikipedia names no film or TV show, only a citation-needed music-video claim); Grand Hotel Stockholm, The Beverly Hilton, Culver Hotel, Hotel Valley Ho (film links too thin or not confirmed by two sources); Grand Hotel Campo dei Fiori (closed).
 - Link audit (indexes 67-71): Salish Lodge, The Langham London, Hotel New Otani Tokyo, The Dolder Grand, Hilton Chicago — all OK.
+
+## 2026-12-08 (scheduled run)
+- Added Portmeirion Hotel & Village, Wales (The Prisoner, 1967) — photo Wolfgang Sauber, CC BY-SA 3.0. Confirmed by Wikipedia and portmeirion.wales; exact Booking.com page (the-portmeirion-castell-deudraeth.html, title "Portmeirion Village & Castell Deudraeth") opened and verified.
+- Added The Randolph Hotel, Oxford (Inspector Morse, Lewis) — photo Ozeye, CC BY-SA 3.0. Confirmed by Wikipedia, Famous Hotels and Experience Oxfordshire; exact Booking.com page (randolph-hotel.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Portmeirion Hotel, The Randolph (new). 0 hotels still lack an article.
+- Guide written: "British TV Detective Hotels You Can Book" (Burgh Island Hotel, The Midland Morecambe, The Randolph).
+- Pending: unchanged.
+- Rejected: The Okura Tokyo (Wikipedia lists only a film set in the hotel, Walk, Don't Run, with no confirmed filming there; You Only Live Twice is a novel mention).
+- Link audit (indexes 72-76): Fairmont Copley Plaza, Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace, The Midland Morecambe — all OK.
