@@ -1,0 +1,30 @@
+{
+  "type": "list",
+  "title": "Hyde Park Movie Hotels in London",
+  "description": "Three London hotels beside Hyde Park with a place on screen: the Royal Lancaster, the Lanesborough and Hilton London Hyde Park, all bookable today.",
+  "h1": "3 Hyde Park movie hotels you can book in London",
+  "intro": "Hyde Park is ringed by grand hotels, and three of them have a documented place on screen. They range from a Hitchcock thriller to a Michael Caine caper and a Kubrick drama.",
+  "hotels": [
+    {
+      "id": "royal-lancaster-london",
+      "note": "Charlie Croker celebrates his release from prison in a suite at the hotel in The Italian Job (1969), filmed there in 1968."
+    },
+    {
+      "id": "the-lanesborough-london",
+      "note": "Its Royal Suite became the pool room in Eyes Wide Shut (1999), where Tom Cruise's character talks with Sydney Pollack's Ziegler."
+    },
+    {
+      "id": "hilton-london-hyde-park",
+      "note": "As the Coburg Hotel it appears in Hitchcock's Frenzy (1972); a fire-escape shot was filmed from a fifth-floor room in September 1971."
+    }
+  ],
+  "outro": "The Royal Lancaster and the Hilton overlook the park from the north side, while the Lanesborough sits at Hyde Park Corner. Pick the one whose film you want to revisit.",
+  "updated": "2026-12-09",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Royal_Lancaster_Hotel",
+    "https://timeout.com/london/news/london-on-screen-the-hotel-from-the-italian-job-111218",
+    "https://timeout.com/london/hotels/london-hotels-in-famous-films",
+    "https://www.countryandtownhouse.com/travel/british-hotels-on-screen/",
+    "https://en.wikipedia.org/wiki/Hilton_London_Hyde_Park"
+  ]
+}
