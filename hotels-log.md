@@ -297,3 +297,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: The Okura Tokyo (Wikipedia lists only a film set in the hotel, Walk, Don't Run, with no confirmed filming there; You Only Live Twice is a novel mention).
 - Link audit (indexes 72-76): Fairmont Copley Plaza, Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace, The Midland Morecambe — all OK.
+
+## 2026-12-09 (scheduled run)
+- Added Britannia Adelphi Hotel, Liverpool (Brideshead Revisited, 1981) — photo Rodhullandemu, CC BY-SA 4.0. Confirmed by Wikipedia and discover-liverpool.com; exact Booking.com page (britannia-adelphi.html, title "Adelphi Hotel, Liverpool") opened and verified.
+- Added Royal Lancaster London (The Italian Job, 1969) — photo Robert Lamb, CC BY-SA 2.0. Confirmed by Wikipedia and Time Out; exact Booking.com page (royal-lancaster.html, title "Royal Lancaster London") opened and verified.
+- Added The Lanesborough, London (Eyes Wide Shut, 1999) — photo Edgar El, CC BY 3.0. Confirmed by Time Out and Country & Town House (Wikipedia names no film); exact Booking.com page (the-lanesborough.html, title "The Lanesborough, Oetker Hotels, London") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Britannia Adelphi, Royal Lancaster, The Lanesborough (new). 0 hotels still lack an article.
+- Guide written: "Hyde Park Movie Hotels in London" (Royal Lancaster, The Lanesborough, Hilton London Hyde Park).
+- Pending: unchanged. Rejected: Pennyhill Park (Wikipedia names no film or TV show); Midland Hotel Manchester (no film link on Wikipedia); Grand Hotel Scarborough (only the 2019 film Scarborough); Grand Hotel Brighton (film links vague: Quadrophenia has no year or scene, Only Fools and Horses and Coronation Street one source); Ritz Madrid, Badrutt's Palace (no film appearance on Wikipedia); White Lotus season 4 hotel (not yet aired, reports conflict).
+- Link audit (indexes 55-59): Fairmont San Francisco, The Royal Hawaiian, Le Meurice, InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin — all OK.
