@@ -306,3 +306,11 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Guide written: "Hyde Park Movie Hotels in London" (Royal Lancaster, The Lanesborough, Hilton London Hyde Park).
 - Pending: unchanged. Rejected: Pennyhill Park (Wikipedia names no film or TV show); Midland Hotel Manchester (no film link on Wikipedia); Grand Hotel Scarborough (only the 2019 film Scarborough); Grand Hotel Brighton (film links vague: Quadrophenia has no year or scene, Only Fools and Horses and Coronation Street one source); Ritz Madrid, Badrutt's Palace (no film appearance on Wikipedia); White Lotus season 4 hotel (not yet aired, reports conflict).
 - Link audit (indexes 55-59): Fairmont San Francisco, The Royal Hawaiian, Le Meurice, InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin — all OK.
+
+## 2026-12-10 (scheduled run)
+- Added Parknasilla Resort & Spa, Sneem (The Lobster, 2015) — photo Robert French, Public domain (historic exterior from the Lawrence Collection). Confirmed by Wikipedia (The Lobster), movie-locations.com and the Irish Examiner; history from the resort's history page and Buildings of Ireland; exact Booking.com page (resort-and-spa.html, title "Parknasilla Resort & Spa, Sneem") opened and verified.
+- Added Regent Hong Kong (Noble House 1988, Nightwatch 1995) — photo T1NH0, CC BY-SA 3.0. Confirmed by Wikipedia and jamesbondlocations.blogspot.com; history from Wikipedia; exact Booking.com page (regent-hong-kong.html, title "Regent Hong Kong, Hong Kong") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Parknasilla Resort, Regent Hong Kong (new). 0 hotels still lack an article. Guide: none (no new topic with 2+ hotels).
+- Pending: unchanged.
+- Rejected: Brown's Hotel London (Rocco Forte says the 1987 Miss Marple At Bertram's Hotel used it, but the Agatha Christie fandom location list gives other addresses for the hotel scenes, so sources conflict); Hotel Barclay Los Angeles (Little Fires Everywhere; no Booking.com page found); Grand Hotel Krakow (film link only on the hotel's own site, not pursued).
+- Link audit (indexes 60-64): The Pierre, Lotte New York Palace, The Drake Chicago, The Don CeSar, The Taj Mahal Palace Mumbai — all OK.
