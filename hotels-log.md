@@ -281,3 +281,36 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Grand Hotel Eastbourne (Wikipedia and Visit Eastbourne name no film or TV show filmed there).
 - Link audit (indexes 6-10): Park Hyatt Tokyo, Fairmont Banff Springs, Fairmont Le Château Frontenac, The Biltmore Los Angeles — OK. FAILED: Timberline Lodge (booking.com/hotel/us/timberline-lodge.html redirects to search results); data.js not edited.
+
+## 2026-12-07 (scheduled run)
+- Added Cliveden House, Taplow (Help! 1965, also Made of Honor 2008 and Sherlock Holmes 2009) — photo Martinvl, CC BY-SA 4.0. Confirmed by Beatles Bible, movie-locations.com, Wikipedia and the hotel's history page; exact Booking.com page (cliveden-taplow.html, title "Cliveden House, Taplow") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Cliveden House (new). 0 hotels still lack an article. Guide: none (no new topic).
+- Pending: added The Empire Hotel, New York (Gossip Girl; Booking page verified, no usable exterior photo on Commons) and Stoke Park, Stoke Poges (Goldfinger; no direct Booking.com page).
+- Rejected: River Street Inn Savannah (Wikipedia names no film or TV show); Hermitage Hotel Nashville (Wikipedia names no film or TV show, only a citation-needed music-video claim); Grand Hotel Stockholm, The Beverly Hilton, Culver Hotel, Hotel Valley Ho (film links too thin or not confirmed by two sources); Grand Hotel Campo dei Fiori (closed).
+- Link audit (indexes 67-71): Salish Lodge, The Langham London, Hotel New Otani Tokyo, The Dolder Grand, Hilton Chicago — all OK.
+
+## 2026-12-08 (scheduled run)
+- Added Portmeirion Hotel & Village, Wales (The Prisoner, 1967) — photo Wolfgang Sauber, CC BY-SA 3.0. Confirmed by Wikipedia and portmeirion.wales; exact Booking.com page (the-portmeirion-castell-deudraeth.html, title "Portmeirion Village & Castell Deudraeth") opened and verified.
+- Added The Randolph Hotel, Oxford (Inspector Morse, Lewis) — photo Ozeye, CC BY-SA 3.0. Confirmed by Wikipedia, Famous Hotels and Experience Oxfordshire; exact Booking.com page (randolph-hotel.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Portmeirion Hotel, The Randolph (new). 0 hotels still lack an article.
+- Guide written: "British TV Detective Hotels You Can Book" (Burgh Island Hotel, The Midland Morecambe, The Randolph).
+- Pending: unchanged.
+- Rejected: The Okura Tokyo (Wikipedia lists only a film set in the hotel, Walk, Don't Run, with no confirmed filming there; You Only Live Twice is a novel mention).
+- Link audit (indexes 72-76): Fairmont Copley Plaza, Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace, The Midland Morecambe — all OK.
+
+## 2026-12-09 (scheduled run)
+- Added Britannia Adelphi Hotel, Liverpool (Brideshead Revisited, 1981) — photo Rodhullandemu, CC BY-SA 4.0. Confirmed by Wikipedia and discover-liverpool.com; exact Booking.com page (britannia-adelphi.html, title "Adelphi Hotel, Liverpool") opened and verified.
+- Added Royal Lancaster London (The Italian Job, 1969) — photo Robert Lamb, CC BY-SA 2.0. Confirmed by Wikipedia and Time Out; exact Booking.com page (royal-lancaster.html, title "Royal Lancaster London") opened and verified.
+- Added The Lanesborough, London (Eyes Wide Shut, 1999) — photo Edgar El, CC BY 3.0. Confirmed by Time Out and Country & Town House (Wikipedia names no film); exact Booking.com page (the-lanesborough.html, title "The Lanesborough, Oetker Hotels, London") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Britannia Adelphi, Royal Lancaster, The Lanesborough (new). 0 hotels still lack an article.
+- Guide written: "Hyde Park Movie Hotels in London" (Royal Lancaster, The Lanesborough, Hilton London Hyde Park).
+- Pending: unchanged. Rejected: Pennyhill Park (Wikipedia names no film or TV show); Midland Hotel Manchester (no film link on Wikipedia); Grand Hotel Scarborough (only the 2019 film Scarborough); Grand Hotel Brighton (film links vague: Quadrophenia has no year or scene, Only Fools and Horses and Coronation Street one source); Ritz Madrid, Badrutt's Palace (no film appearance on Wikipedia); White Lotus season 4 hotel (not yet aired, reports conflict).
+- Link audit (indexes 55-59): Fairmont San Francisco, The Royal Hawaiian, Le Meurice, InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin — all OK.
+
+## 2026-12-10 (scheduled run)
+- Added Parknasilla Resort & Spa, Sneem (The Lobster, 2015) — photo Robert French, Public domain (historic exterior from the Lawrence Collection). Confirmed by Wikipedia (The Lobster), movie-locations.com and the Irish Examiner; history from the resort's history page and Buildings of Ireland; exact Booking.com page (resort-and-spa.html, title "Parknasilla Resort & Spa, Sneem") opened and verified.
+- Added Regent Hong Kong (Noble House 1988, Nightwatch 1995) — photo T1NH0, CC BY-SA 3.0. Confirmed by Wikipedia and jamesbondlocations.blogspot.com; history from Wikipedia; exact Booking.com page (regent-hong-kong.html, title "Regent Hong Kong, Hong Kong") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Parknasilla Resort, Regent Hong Kong (new). 0 hotels still lack an article. Guide: none (no new topic with 2+ hotels).
+- Pending: unchanged.
+- Rejected: Brown's Hotel London (Rocco Forte says the 1987 Miss Marple At Bertram's Hotel used it, but the Agatha Christie fandom location list gives other addresses for the hotel scenes, so sources conflict); Hotel Barclay Los Angeles (Little Fires Everywhere; no Booking.com page found); Grand Hotel Krakow (film link only on the hotel's own site, not pursued).
+- Link audit (indexes 60-64): The Pierre, Lotte New York Palace, The Drake Chicago, The Don CeSar, The Taj Mahal Palace Mumbai — all OK.
