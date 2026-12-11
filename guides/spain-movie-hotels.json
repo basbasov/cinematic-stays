@@ -1,0 +1,30 @@
+{
+  "type": "list",
+  "title": "Spain Movie Hotels You Can Book",
+  "description": "Three Spanish hotels with a place on screen: Hotel Alfonso XIII in Seville, Hotel de la Reconquista in Oviedo and Hotel María Cristina in San Sebastián.",
+  "h1": "3 Spanish movie hotels you can book today",
+  "intro": "Spain's tourism board promotes a short list of hotels with a film past, and three of them are bookable today. They span a David Lean epic, a Woody Allen romance and a Woody Allen comedy.",
+  "hotels": [
+    {
+      "id": "hotel-alfonso-xiii-seville",
+      "note": "Its courtyard served as the British officers' club in Cairo in Lawrence of Arabia (1962), and season 3 of The Crown also filmed here."
+    },
+    {
+      "id": "hotel-de-la-reconquista-oviedo",
+      "note": "In Vicky Cristina Barcelona (2008), Juan Antonio chooses this former hospice for the characters' weekend in Oviedo."
+    },
+    {
+      "id": "hotel-maria-cristina-san-sebastian",
+      "note": "In Rifkin's Festival (2020), it is where the characters attending the San Sebastián film festival stay."
+    }
+  ],
+  "outro": "Seville is the south, Oviedo the green north and San Sebastián the Basque coast, so the three work as stops on very different trips. Pick the film you want to revisit and start from there.",
+  "updated": "2026-12-11",
+  "sources": [
+    "https://www.spain.info/en/top/hotels-lovers-of-great-films/",
+    "https://www.idealista.com/en/news/node/910587",
+    "https://www.lonelyplanet.com/articles/seville-favourite-location-filmmakers",
+    "https://movie-locations.com/movies/v/Vicky-Cristina-Barcelona.php",
+    "https://sansebastianturismoa.eus/en/blog/donosti-feeling/5486-a-walk-around-woody-allen-s-san-sebastian"
+  ]
+}
