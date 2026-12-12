@@ -314,3 +314,20 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Brown's Hotel London (Rocco Forte says the 1987 Miss Marple At Bertram's Hotel used it, but the Agatha Christie fandom location list gives other addresses for the hotel scenes, so sources conflict); Hotel Barclay Los Angeles (Little Fires Everywhere; no Booking.com page found); Grand Hotel Krakow (film link only on the hotel's own site, not pursued).
 - Link audit (indexes 60-64): The Pierre, Lotte New York Palace, The Drake Chicago, The Don CeSar, The Taj Mahal Palace Mumbai — all OK.
+
+## 2026-12-11 (scheduled run)
+- Added Eurostars Hotel de la Reconquista, Oviedo (Vicky Cristina Barcelona, 2008) — photo Zarateman, CC0. Confirmed by movie-locations.com, Spain's tourism board (spain.info) and woodyallenpages.com; history from Spanish Wikipedia; exact Booking.com page (eurostars-hotel-de-la-reconquista.html, title "Eurostars Hotel de la Reconquista, Oviedo") opened and verified.
+- Added Hotel Alfonso XIII, Seville (Lawrence of Arabia 1962, The Crown season 3) — photo Diego Delso, CC BY-SA 4.0. Confirmed by spain.info, idealista.com and Lonely Planet; history from Wikipedia; exact Booking.com page (starwoodalfonso.html, title "Hotel Alfonso XIII, a Luxury Collection Hotel, Seville") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Hotel de la Reconquista, Hotel Alfonso XIII (new). 0 hotels still lack an article.
+- Guide written: "Spain Movie Hotels You Can Book" (Alfonso XIII, Reconquista, María Cristina).
+- Pending: unchanged.
+- Rejected: Juvet Landscape Hotel, Valldal (Ex Machina; no exact Booking.com page found, Michelin says reservations go through the hotel); Hotel im Palais Schwarzenberg Vienna (Before Sunrise link not confirmed for the hotel); Westin Palace Madrid (film claim from one tourism page only).
+- Link audit (indexes 25-29): Çırağan Palace, Gstaad Palace, The Westin Grand Berlin — OK. Old Cataract Aswan and Carlton Cannes — page loads with the right title but Booking redirected to a different slug (old-cataract-aswan-operated-by-mandarin-oriental.html, carlton-cannes-a-regent-hotel.html); data.js not edited.
+
+## 2026-12-12 (scheduled run)
+- Added Hotel Edison Times Square, New York (Bullets over Broadway 1994, Birdman 2014 via the Rum House bar) — photo ajay_suresh, CC BY 4.0. Confirmed by Wikipedia and movie-locations.com (Bullets over Broadway) and by Wikipedia and iamnotastalker.com (Birdman); history from Wikipedia and iamnotastalker.com; exact Booking.com page (edison-triumph-group.html, title "Hotel Edison Times Square") opened and verified. The Godfather link is left out because sources conflict (the bar scene may have been shot at the Hotel St. George, Brooklyn).
+- Added The Westgate Hotel, San Diego (One Battle After Another, 2025) — photo Nehrams2020, CC BY-SA 3.0. Confirmed by Wikipedia, movie-locations.com and 10News (Governor's Suite, grand staircase, lobby); history from Wikipedia; exact Booking.com page (the-westgate.html, title "The Westgate Hotel, San Diego") opened and verified. Scavenger Hunt (1979) is only on Wikipedia, so it is not listed. Supabase url is empty, so no admin.html step needed.
+- Articles written: Hotel Edison, The Westgate Hotel (new). 0 hotels still lack an article. Guide: none (no new topic).
+- Pending: added Oheka Castle, Huntington NY (Succession season 2 stand-in for the Hungarian castle, Royal Pains; sources Time, Untapped Cities, Wikipedia; Commons has "OHEKA CASTLE exterior view 1-4.jpg" but no direct Booking.com hotel page slug could be found; Booking lists it as "OHEKA CASTLE, hotel in Huntington").
+- Rejected: Ravla Khempur (Best Exotic Marigold Hotel; film link strong, Commons photos exist, but no exact Booking.com page found); Amanzoe, Porto Heli (Glass Onion; not on Booking.com); Anantara Mai Khao, Bophut and Lawana (White Lotus season 3; no Commons photos); Hotel Café Royal London (Wikipedia names no film).
+- Link audit (indexes 77-81): Cliveden House, Portmeirion, The Randolph, Adelphi Liverpool, Royal Lancaster — all OK.

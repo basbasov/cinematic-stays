@@ -68,3 +68,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/gb/stoke-park.html — NOT valid on 2026-12-07: redirects to search results (no direct Booking.com page). Re-check later.
 - Sources: https://en.wikipedia.org/wiki/Stoke_Park,_Buckinghamshire ; https://movie-locations.com/movies/g/Goldfinger.php
 - Photo: not checked yet.
+
+## Oheka Castle, Huntington (Long Island) — USA
+- Movies: Succession season 2 (2019; stands in for the Hungarian castle in the "Hunting" episode), Royal Pains (as Shadow Pond mansion); Citizen Kane only used photographs of it.
+- Booking.com: not found. Booking lists "OHEKA CASTLE, hotel in Huntington" on city pages, but no exact hotel page URL could be found through search.
+- Sources: https://en.wikipedia.org/wiki/Oheka_Castle ; https://time.com/5661580/succession-hungary-castle/ ; https://untappedcities.com/2023/04/07/succession-filming-locations-nyc/34/
+- Photo: Commons "OHEKA CASTLE exterior view 1.jpg" to "exterior view 4.jpg" exist (author and license still to check).
