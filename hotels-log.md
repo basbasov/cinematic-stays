@@ -331,3 +331,13 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Oheka Castle, Huntington NY (Succession season 2 stand-in for the Hungarian castle, Royal Pains; sources Time, Untapped Cities, Wikipedia; Commons has "OHEKA CASTLE exterior view 1-4.jpg" but no direct Booking.com hotel page slug could be found; Booking lists it as "OHEKA CASTLE, hotel in Huntington").
 - Rejected: Ravla Khempur (Best Exotic Marigold Hotel; film link strong, Commons photos exist, but no exact Booking.com page found); Amanzoe, Porto Heli (Glass Onion; not on Booking.com); Anantara Mai Khao, Bophut and Lawana (White Lotus season 3; no Commons photos); Hotel Café Royal London (Wikipedia names no film).
 - Link audit (indexes 77-81): Cliveden House, Portmeirion, The Randolph, Adelphi Liverpool, Royal Lancaster — all OK.
+
+## 2026-12-13 (scheduled run)
+- Added Westgate Las Vegas Resort & Casino (Diamonds Are Forever 1971, Indecent Proposal 1993) — photo Jeff Hitchcock, CC BY 2.0. Confirmed by Wikipedia (hotel and Indecent Proposal pages) and movie-locations.com; exact Booking.com page (las-vegas-hotel.html, title "Westgate Las Vegas Resort and Casino") opened and verified.
+- Added Covent Garden Hotel, London (Match Point 2005, Brasserie Max dinner scene) — photo CVB, CC BY-SA 4.0. Confirmed by Wikipedia (hotel and film pages) and movie-locations.com; history from Design Hotels, Michelin Guide and Wikipedia; exact Booking.com page (covent-garden.html, title "Covent Garden Hotel, Firmdale Hotels") opened and verified.
+- Added Ettington Park Hotel, Stratford-upon-Avon (The Haunting 1963 as Hill House, The Watcher in the Woods 1980) — photo Mike Gentry, CC BY-SA 2.0. Confirmed by Wikipedia, movie-locations.com and Slashfilm; exact Booking.com page (ettingtonpark.html, title "Ettington Park Hotel, Stratford-upon-Avon") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Westgate Las Vegas, Covent Garden Hotel, Ettington Park Hotel (new). 0 hotels still lack an article.
+- Guide written: "Woody Allen Movie Hotels You Can Book" (Hotel de la Reconquista, Hotel María Cristina, Covent Garden Hotel).
+- Pending: unchanged.
+- Rejected: Grand-Hôtel du Cap-Ferrat (Emily in Paris; Wikipedia names no production filmed there, only a 1933 film crew staying); Circus Circus Las Vegas (Diamonds Are Forever; not pursued this run).
+- Link audit (indexes 79-83): The Randolph Hotel, Britannia Adelphi, Royal Lancaster, The Lanesborough, Parknasilla Resort & Spa — all OK.
