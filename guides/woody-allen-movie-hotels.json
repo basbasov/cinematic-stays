@@ -1,0 +1,30 @@
+{
+  "type": "list",
+  "title": "Woody Allen Movie Hotels You Can Book",
+  "description": "Three real hotels from Woody Allen films that take guests today: Oviedo's Reconquista, San Sebastián's María Cristina and London's Covent Garden Hotel.",
+  "h1": "3 Woody Allen movie hotels you can book",
+  "intro": "Woody Allen has filmed in several European cities, and three of the hotels in his films welcome guests today. One is in Oviedo, one in San Sebastián and one in London.",
+  "hotels": [
+    {
+      "id": "hotel-de-la-reconquista-oviedo",
+      "note": "Spain's national tourism site says Allen chose Eurostars Hotel La Reconquista for filming Vicky Cristina Barcelona (2008), where the story moves to Oviedo for a weekend."
+    },
+    {
+      "id": "hotel-maria-cristina-san-sebastian",
+      "note": "The hotel is the setting of Rifkin's Festival, which was shot in San Sebastián from July to August 2019 and premiered at the city's film festival in September 2020."
+    },
+    {
+      "id": "covent-garden-hotel-london",
+      "note": "The lobby and restaurant appear in Match Point (2005), where the dinner for the four main characters is set in Brasserie Max, the restaurant off the lobby."
+    }
+  ],
+  "outro": "Each hotel sits in the middle of the city it plays on screen, so you can pair a stay with a walk through the neighbourhood where the film was shot.",
+  "updated": "2026-12-13",
+  "sources": [
+    "https://www.spain.info/en/top/hotels-lovers-of-great-films/",
+    "https://en.wikipedia.org/wiki/Rifkin%27s_Festival",
+    "https://en.wikipedia.org/wiki/Covent_Garden_Hotel",
+    "https://en.wikipedia.org/wiki/Match_Point",
+    "https://movie-locations.com/movies/m/Match-Point.php"
+  ]
+}
