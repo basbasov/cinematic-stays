@@ -74,3 +74,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: not found. Booking lists "OHEKA CASTLE, hotel in Huntington" on city pages, but no exact hotel page URL could be found through search.
 - Sources: https://en.wikipedia.org/wiki/Oheka_Castle ; https://time.com/5661580/succession-hungary-castle/ ; https://untappedcities.com/2023/04/07/succession-filming-locations-nyc/34/
 - Photo: Commons "OHEKA CASTLE exterior view 1.jpg" to "exterior view 4.jpg" exist (author and license still to check).
+
+## Tubac Golf Resort & Spa, Tubac — USA
+- Movies: Tin Cup (1996); Rancho nine hole 4 is the "Tin Cup hole" and many scenes were filmed on the resort grounds (Wikipedia, Historic Hotels of America, Colorado AvidGolfer).
+- Booking.com: https://www.booking.com/hotel/us/tubac-golf-resort-amp-spa.html (opened and verified 2026-12-14, title "Tubac Golf Resort & Spa, Tubac")
+- Sources: https://en.wikipedia.org/wiki/Tubac_Golf_Resort_and_Spa ; https://www.historichotels.org/us/hotels-resorts/tubac-golf-resort-and-spa/history.php ; https://coloradoavidgolfer.com/timeless-tubac-golf-resort-spa/
+- Photo: Commons category "Tubac Golf Resort and Spa" has "Tubac Golf Resort and Spa 3.jpg" (1600x1065, CC BY 2.0), "Tubac Golf Resort and Spa.jpg" and "... 2.jpg" (CC BY 2.0), but the Author field is only a Flickr profile URL (flickr.com/photos/billmorrow), no named author. Needs a human check of the author name before use; then it can go into data.js.
