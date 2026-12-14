@@ -1631,6 +1631,23 @@ const HOTELS = [
     photoCredit: "Mike Gentry (Wikimedia Commons, CC BY-SA 2.0)",
     photoGradient: "linear-gradient(135deg,#6b5b7b,#2d2438)",
   },
+  {
+    id: "fairmont-jasper-park-lodge",
+    name: "Fairmont Jasper Park Lodge",
+    city: "Jasper",
+    cityEmoji: "🏔️",
+    country: "Canada",
+    genre: "Drama",
+    genreEmoji: "🎭",
+    era: "1950s",
+    movies: ["River of No Return", "The Emperor Waltz"],
+    scene: "Marilyn Monroe and Robert Mitchum stayed at the lodge in 1953 while River of No Return was shot in Jasper National Park, and Marilyn was famously asked to leave the dining room over her outfit. The lodge's own history also lists The Emperor Waltz (1946, Bing Crosby) among the films shot at the resort.",
+    story: "The lodge grew out of a summer tent camp on Lac Beauvert that Canadian National Railway bought in 1921, and its first bungalow opened in June 1922 as Jasper Park Lodge. Architect John Schofield favoured small log cabins spread across the landscape, and the resort now sits on about 700 acres beside the lake.",
+    bookingUrl: "https://www.booking.com/hotel/ca/jasper-1-old-lodge-road.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/0/03/Jasper_Park_Lodge.jpg",
+    photoCredit: "Eric Titcombe (Wikimedia Commons, CC BY 2.0)",
+    photoGradient: "linear-gradient(135deg,#4f7f8c,#24464f)",
+  },
 ];
 
 /* NOTES FOR LATER:
