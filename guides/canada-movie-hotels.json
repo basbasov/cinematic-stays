@@ -1,0 +1,34 @@
+{
+  "type": "list",
+  "title": "Canada Movie Hotels You Can Book",
+  "description": "Four Canadian hotels with a place on screen: Fairmont Banff Springs, Château Frontenac, Hotel Vancouver and Jasper Park Lodge. Film facts and where to stay.",
+  "h1": "4 Canadian movie hotels you can book today",
+  "intro": "Canada's grand railway hotels have long been popular with film crews, and four of them are easy to book today. They cover a Hitchcock thriller, a Marilyn Monroe western and a Disney Channel comedy.",
+  "hotels": [
+    {
+      "id": "fairmont-banff-springs",
+      "note": "Marilyn Monroe and Joe DiMaggio stayed at this Scottish Baronial castle hotel in 1953 while River of No Return was filmed in the Rockies nearby."
+    },
+    {
+      "id": "fairmont-jasper-park-lodge",
+      "note": "Monroe and Robert Mitchum also stayed at this lakeside lodge during the Jasper part of River of No Return, and Historic Hotels lists several other films shot at the resort."
+    },
+    {
+      "id": "fairmont-chateau-frontenac",
+      "note": "Hitchcock's I Confess (1953) has its killer flee into the Château Frontenac, and the hotel's real manager played himself in the film."
+    },
+    {
+      "id": "fairmont-hotel-vancouver",
+      "note": "The chateau-style facade stood in for the Tipton Hotel in The Suite Life of Zack & Cody, although the interiors were built in Los Angeles."
+    }
+  ],
+  "outro": "Banff and Jasper suit a Rockies road trip, Quebec City a winter-carnival weekend and Vancouver a city break. Pick the film you want to revisit and plan the trip around it.",
+  "updated": "2026-12-14",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fairmont_Jasper_Park_Lodge",
+    "https://www.historichotels.org/hotels-resorts/fairmont-jasper-park-lodge/history",
+    "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+    "https://en.wikipedia.org/wiki/I_Confess_(film)",
+    "https://en.wikipedia.org/wiki/The_Suite_Life_of_Zack_%26_Cody"
+  ]
+}
