@@ -341,3 +341,11 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Grand-Hôtel du Cap-Ferrat (Emily in Paris; Wikipedia names no production filmed there, only a 1933 film crew staying); Circus Circus Las Vegas (Diamonds Are Forever; not pursued this run).
 - Link audit (indexes 79-83): The Randolph Hotel, Britannia Adelphi, Royal Lancaster, The Lanesborough, Parknasilla Resort & Spa — all OK.
+
+## 2026-12-14 (scheduled run)
+- Added Fairmont Jasper Park Lodge, Jasper (River of No Return 1954 stay of Monroe and Mitchum; Emperor Waltz, Under Suspicion, Rose Marie listed as shot at the resort) — photo Eric Titcombe, CC BY 2.0. Confirmed by Wikipedia, Historic Hotels Worldwide, Nuvo Magazine and CTV News; exact Booking.com page (jasper-1-old-lodge-road.html, title "Fairmont Jasper Park Lodge") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Fairmont Jasper Park Lodge (new). 0 hotels still lack an article.
+- Guide written: "Canada Movie Hotels You Can Book" (Banff Springs, Jasper Park Lodge, Château Frontenac, Hotel Vancouver).
+- Pending: added Tubac Golf Resort & Spa (Tin Cup 1996; Booking page verified; Commons photos by Flickr user billmorrow have no named author).
+- Rejected: Hotel Paisano, Marfa (Giant 1956; cast stayed there but the hotel does not appear on screen); Lake Lure Inn (Dirty Dancing; cast stayed, no filming at the inn per news report); Queen Mary Long Beach (Wikipedia names no film shot aboard in its hotel years); Fairmont Château Laurier (no solid two-source film link found); Grand Hotel et des Palmes Palermo (no film appearance found).
+- Link audit (indexes 84-88): Regent Hong Kong, Eurostars Hotel de la Reconquista, Hotel Alfonso XIII, Hotel Edison Times Square, The Westgate Hotel — all OK.
