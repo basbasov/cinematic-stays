@@ -349,3 +349,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Tubac Golf Resort & Spa (Tin Cup 1996; Booking page verified; Commons photos by Flickr user billmorrow have no named author).
 - Rejected: Hotel Paisano, Marfa (Giant 1956; cast stayed there but the hotel does not appear on screen); Lake Lure Inn (Dirty Dancing; cast stayed, no filming at the inn per news report); Queen Mary Long Beach (Wikipedia names no film shot aboard in its hotel years); Fairmont Château Laurier (no solid two-source film link found); Grand Hotel et des Palmes Palermo (no film appearance found).
 - Link audit (indexes 84-88): Regent Hong Kong, Eurostars Hotel de la Reconquista, Hotel Alfonso XIII, Hotel Edison Times Square, The Westgate Hotel — all OK.
+
+## 2026-12-15 (scheduled run)
+- Added The Carlyle, A Rosewood Hotel, New York (Hannah and Her Sisters 1986, Sex and the City: The Movie 2008) — photo Jim.henderson, CC0. Confirmed by Wikipedia, I Am Not a Stalker, On Location Tours and the hotel's press kit; exact Booking.com page (the-carlyle-a-rosewood.html) opened and verified.
+- Added Hotel Washington, Washington DC (The Godfather Part II, Contact, Wonder Woman 1984) — photo AgnosticPreachersKid, CC BY-SA 3.0. Confirmed by Wikipedia, the hotel's film page, washington.org and the DC film office; exact Booking.com page (hotel-washington.html) opened and verified.
+- Added Schatzalp Hotel, Davos (Youth 2015) — photo Tiia Monto, CC BY-SA 3.0. Confirmed by Swiss Tourism, SRF and Wikipedia (Youth page for context); exact Booking.com page (schatzalp.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The Carlyle, Hotel Washington, Schatzalp (new). 0 hotels still lack an article. Guide: none (no new topic with 3+ hotels).
+- Pending: unchanged.
+- Rejected: Hotel Colorado, Glenwood Springs (only a 1926 film on Wikipedia); Hotel Hershey (no film appearance on Wikipedia); No Way Out is left out of the Hotel Washington entry because Historic Hotels credits it to the Omni Shoreham.
+- Link audit (indexes 71-75): Hilton Chicago, Fairmont Copley Plaza, Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace — all OK.
