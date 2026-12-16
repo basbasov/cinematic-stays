@@ -349,3 +349,20 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Tubac Golf Resort & Spa (Tin Cup 1996; Booking page verified; Commons photos by Flickr user billmorrow have no named author).
 - Rejected: Hotel Paisano, Marfa (Giant 1956; cast stayed there but the hotel does not appear on screen); Lake Lure Inn (Dirty Dancing; cast stayed, no filming at the inn per news report); Queen Mary Long Beach (Wikipedia names no film shot aboard in its hotel years); Fairmont Château Laurier (no solid two-source film link found); Grand Hotel et des Palmes Palermo (no film appearance found).
 - Link audit (indexes 84-88): Regent Hong Kong, Eurostars Hotel de la Reconquista, Hotel Alfonso XIII, Hotel Edison Times Square, The Westgate Hotel — all OK.
+
+## 2026-12-15 (scheduled run)
+- Added The Carlyle, A Rosewood Hotel, New York (Hannah and Her Sisters 1986, Sex and the City: The Movie 2008) — photo Jim.henderson, CC0. Confirmed by Wikipedia, I Am Not a Stalker, On Location Tours and the hotel's press kit; exact Booking.com page (the-carlyle-a-rosewood.html) opened and verified.
+- Added Hotel Washington, Washington DC (The Godfather Part II, Contact, Wonder Woman 1984) — photo AgnosticPreachersKid, CC BY-SA 3.0. Confirmed by Wikipedia, the hotel's film page, washington.org and the DC film office; exact Booking.com page (hotel-washington.html) opened and verified.
+- Added Schatzalp Hotel, Davos (Youth 2015) — photo Tiia Monto, CC BY-SA 3.0. Confirmed by Swiss Tourism, SRF and Wikipedia (Youth page for context); exact Booking.com page (schatzalp.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The Carlyle, Hotel Washington, Schatzalp (new). 0 hotels still lack an article. Guide: none (no new topic with 3+ hotels).
+- Pending: unchanged.
+- Rejected: Hotel Colorado, Glenwood Springs (only a 1926 film on Wikipedia); Hotel Hershey (no film appearance on Wikipedia); No Way Out is left out of the Hotel Washington entry because Historic Hotels credits it to the Omni Shoreham.
+- Link audit (indexes 71-75): Hilton Chicago, Fairmont Copley Plaza, Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace — all OK.
+
+## 2026-12-16 (scheduled run)
+- Added Taj Falaknuma Palace, Hyderabad (Radhe Shyam, Sikandar, K.G.F: Chapter 2) — photo Ronakshah1990, CC BY-SA 4.0. Confirmed by Wikipedia, Gulte and Siasat; history from Wikipedia; exact Booking.com page (taj-falaknuma-palace.html, title "Taj Falaknuma Palace, Hyderabad") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Added Samode Palace, near Jaipur (The Far Pavilions 1984, Beecham House 2019) — photo Saifulislam09, CC0 (own work, 1026 px). Confirmed by Wikipedia and PBS Masterpiece; exact Booking.com page (samode-palace.html, title "Samode Palace 45 kms from Jaipur") opened and verified.
+- Articles written: Taj Falaknuma Palace, Samode Palace (new). 0 hotels still lack an article. Guide: none (the India palace topic already has a guide).
+- Pending: unchanged.
+- Rejected: Grand Hotel Miramonti Majestic, Cortina (For Your Eyes Only; closed since 2023); Fairmont Peace Hotel Shanghai (Wikipedia names no film shot there; renovation until 2027); Grand Hotel Excelsior Vittoria Sorrento (Avanti! only on movie-locations.com, no second source); Mount Kenya Safari Club, El Minzah Tangier, Regina Isabella Ischia, Hôtel du Palais Biarritz, Raffles Grand Hotel d'Angkor (no documented filming at the hotel found); Peninsula Hong Kong (already rejected).
+- Link audit (indexes 22-26): Hotel Danieli, The Hotel Windsor, Copacabana Palace, Çırağan Palace Kempinski, Gstaad Palace — all OK.
