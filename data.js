@@ -1733,6 +1733,23 @@ const HOTELS = [
     photoCredit: "Saifulislam09 (Wikimedia Commons, CC0)",
     photoGradient: "linear-gradient(135deg,#d9a35f,#8a5a2b)",
   },
+  {
+    id: "schlosshotel-kronberg",
+    name: "Schlosshotel Kronberg",
+    city: "Kronberg im Taunus, near Frankfurt",
+    cityEmoji: "🏰",
+    country: "Germany",
+    genre: "Drama",
+    genreEmoji: "🎭",
+    era: "2020s",
+    movies: ["Spencer"],
+    scene: "Most of the interior scenes of Spencer (2021), the drama with Kristen Stewart as Princess Diana, were shot here, with the castle hotel doubling for Sandringham House. The Red Salon, Green Salon and library all appear in the film.",
+    story: "The castle was built between 1889 and 1893 for the dowager German Empress Victoria and was first called Schloss Friedrichshof. After the Second World War it served as a US officers' club, and it suffered a fire in 1967. Today it is a five-star hotel set in a large park.",
+    bookingUrl: "https://www.booking.com/hotel/de/schlosshotel-kronberg.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/7/7b/Schlosshotel-kronberg002.jpg",
+    photoCredit: "dontworry (Wikimedia Commons, CC BY-SA 3.0)",
+    photoGradient: "linear-gradient(135deg,#7a8f6b,#3f5a45)",
+  },
 ];
 
 /* NOTES FOR LATER:
