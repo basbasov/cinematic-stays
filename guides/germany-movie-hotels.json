@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "Germany Movie Hotels You Can Book",
+  "description": "Three German hotels with a place on screen: Hotel Adlon and The Westin Grand in Berlin, and Schlosshotel Kronberg near Frankfurt.",
+  "h1": "3 German movie hotels you can book today",
+  "intro": "Germany's hotels have played thriller hideouts and royal palaces on screen. Two are on Berlin's historic boulevards and one is a castle in the Taunus hills.",
+  "hotels": [
+    {
+      "id": "hotel-adlon-berlin",
+      "note": "Much of the 2011 thriller Unknown with Liam Neeson takes place at the Adlon, opposite the Brandenburg Gate."
+    },
+    {
+      "id": "westin-grand-berlin",
+      "note": "Matt Damon and Franka Potente spent about a week filming key Bourne Supremacy scenes here, including the foyer and its grand staircase."
+    },
+    {
+      "id": "schlosshotel-kronberg",
+      "note": "Most of the interior scenes of Spencer (2021) were shot at this castle hotel, which stood in for Sandringham House."
+    }
+  ],
+  "outro": "Berlin's two hotels sit a short walk apart on Unter den Linden and Friedrichstrasse, so they combine well in one city break. Kronberg is a separate trip from Frankfurt, best for a quiet castle stay.",
+  "updated": "2026-12-17",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hotel_Adlon",
+    "https://about.visitberlin.de/en/westin-grand-berlin",
+    "https://www.deutschland.de/en/topic/culture/germany",
+    "https://eufcn.com/?p=6746"
+  ]
+}
