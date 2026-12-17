@@ -366,3 +366,11 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Grand Hotel Miramonti Majestic, Cortina (For Your Eyes Only; closed since 2023); Fairmont Peace Hotel Shanghai (Wikipedia names no film shot there; renovation until 2027); Grand Hotel Excelsior Vittoria Sorrento (Avanti! only on movie-locations.com, no second source); Mount Kenya Safari Club, El Minzah Tangier, Regina Isabella Ischia, Hôtel du Palais Biarritz, Raffles Grand Hotel d'Angkor (no documented filming at the hotel found); Peninsula Hong Kong (already rejected).
 - Link audit (indexes 22-26): Hotel Danieli, The Hotel Windsor, Copacabana Palace, Çırağan Palace Kempinski, Gstaad Palace — all OK.
+
+## 2026-12-17 (scheduled run)
+- Added Schlosshotel Kronberg, near Frankfurt (Spencer, 2021) — photo dontworry, CC BY-SA 3.0. Confirmed by Wikipedia, deutschland.de and the European Film Commissions Network (EUFCN); history from Wikipedia; exact Booking.com page (schlosshotel-kronberg.html, title "Schlosshotel Kronberg - Hotel Frankfurt") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Schlosshotel Kronberg (new). 0 hotels still lack an article.
+- Guide written: "Germany Movie Hotels You Can Book" (Hotel Adlon, The Westin Grand Berlin, Schlosshotel Kronberg).
+- Pending: unchanged.
+- Rejected: Royal Castle Hotel, Dartmouth (Ordeal by Innocence 1984; film link on Wikipedia and the hotel's blog, but no exact Booking.com page slug found, only city listings).
+- Link audit (indexes 89-93): Westgate Las Vegas, Covent Garden Hotel, Ettington Park Hotel, Fairmont Jasper Park Lodge, The Carlyle — all OK.
