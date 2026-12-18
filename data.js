@@ -1750,6 +1750,23 @@ const HOTELS = [
     photoCredit: "dontworry (Wikimedia Commons, CC BY-SA 3.0)",
     photoGradient: "linear-gradient(135deg,#7a8f6b,#3f5a45)",
   },
+  {
+    id: "st-regis-kuala-lumpur",
+    name: "The St. Regis Kuala Lumpur",
+    city: "Kuala Lumpur",
+    cityEmoji: "🌆",
+    country: "Malaysia",
+    genre: "Romance",
+    genreEmoji: "💕",
+    era: "2010s",
+    movies: ["Crazy Rich Asians"],
+    scene: "The hotel's Astor Bar was dressed up as a luxury jewellery boutique for Crazy Rich Asians (2018), in the scene that introduces Astrid Leong. The production turned the bar's wine fridges into display cases.",
+    story: "The St. Regis Kuala Lumpur opened in May 2016 as part of the ONE IFC development in the KL Sentral district. It has 208 rooms and views over the Lake Gardens, the National Museum and the Houses of Parliament, and the Astor Bar sits beneath a ceiling of golden Italian tiles.",
+    bookingUrl: "https://www.booking.com/hotel/my/the-st-regis-kuala-lumpur.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/6/65/St_regis_2014.jpg",
+    photoCredit: "CEphoto, Uwe Aranas (Wikimedia Commons, CC BY-SA 3.0)",
+    photoGradient: "linear-gradient(135deg,#c9a24b,#6b4a1e)",
+  },
 ];
 
 /* NOTES FOR LATER:
