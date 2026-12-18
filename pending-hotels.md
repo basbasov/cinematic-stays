@@ -80,3 +80,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/us/tubac-golf-resort-amp-spa.html (opened and verified 2026-12-14, title "Tubac Golf Resort & Spa, Tubac")
 - Sources: https://en.wikipedia.org/wiki/Tubac_Golf_Resort_and_Spa ; https://www.historichotels.org/us/hotels-resorts/tubac-golf-resort-and-spa/history.php ; https://coloradoavidgolfer.com/timeless-tubac-golf-resort-spa/
 - Photo: Commons category "Tubac Golf Resort and Spa" has "Tubac Golf Resort and Spa 3.jpg" (1600x1065, CC BY 2.0), "Tubac Golf Resort and Spa.jpg" and "... 2.jpg" (CC BY 2.0), but the Author field is only a Flickr profile URL (flickr.com/photos/billmorrow), no named author. Needs a human check of the author name before use; then it can go into data.js.
+
+## Alvear Palace Hotel, Buenos Aires — Argentina
+- Movies: Il Gaucho (1964, "filmed largely in the hotel" per Wikipedia), The Things of Love, Part II (1995, scenes filmed in the hotel per Wikipedia); Historic Hotels lists both plus Walt & El Grupo (2009) but does not say what role the hotel played.
+- Booking.com: https://www.booking.com/hotel/ar/alvear-palace.html (opened and verified 2026-12-18, title "Alvear Palace Hotel - Leading Hotels of the World")
+- Sources: https://en.wikipedia.org/wiki/Alvear_Palace_Hotel ; https://www.historichotels.org/hotels-resorts/alvear-palace-hotel/history.php — a second source confirming filming at the hotel is still needed.
+- Photo: Commons "Hotelalvear.JPG" (Aleposta, CC BY-SA 4.0, 2304x3072), a clear exterior. Ready to use once the film link has a second source.
