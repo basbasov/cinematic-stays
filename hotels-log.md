@@ -374,3 +374,10 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged.
 - Rejected: Royal Castle Hotel, Dartmouth (Ordeal by Innocence 1984; film link on Wikipedia and the hotel's blog, but no exact Booking.com page slug found, only city listings).
 - Link audit (indexes 89-93): Westgate Las Vegas, Covent Garden Hotel, Ettington Park Hotel, Fairmont Jasper Park Lodge, The Carlyle — all OK.
+
+## 2026-12-18 (scheduled run)
+- Added The St. Regis Kuala Lumpur (Crazy Rich Asians 2018; the Astor Bar became Astrid's jewellery boutique) — photo CEphoto, Uwe Aranas, CC BY-SA 3.0. Confirmed by Galerie magazine, The Star and the New Straits Times; history from the hotel's 2016 opening press release (hotel-online.com); exact Booking.com page (the-st-regis-kuala-lumpur.html, title "The St. Regis Kuala Lumpur") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The St. Regis Kuala Lumpur (new). 0 hotels still lack an article. Guide: none (the Crazy Rich Asians guide already exists; no new topic).
+- Pending: added Alvear Palace Hotel, Buenos Aires (Il Gaucho 1964, The Things of Love Part II 1995; Booking page alvear-palace.html opened and verified; Commons photo "Hotelalvear.JPG" by Aleposta, CC BY-SA 4.0, clear exterior; only Wikipedia says the films were shot at the hotel, Historic Hotels only lists them, so a second source is needed).
+- Rejected: Amanjena Marrakech (Sex and the City 2; Booking page amanjena.html exists but Commons has no photo of the hotel); Palace Hotel Broken Hill (Priscilla; Booking page shows no reservations possible); Hotel Cleveland (no scene shot at the hotel for Superman 2025).
+- Link audit (indexes 60-64): The Pierre, Lotte New York Palace, The Drake Chicago, The Don CeSar, The Taj Mahal Palace Mumbai — all OK.
