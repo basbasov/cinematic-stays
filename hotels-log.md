@@ -381,3 +381,10 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Alvear Palace Hotel, Buenos Aires (Il Gaucho 1964, The Things of Love Part II 1995; Booking page alvear-palace.html opened and verified; Commons photo "Hotelalvear.JPG" by Aleposta, CC BY-SA 4.0, clear exterior; only Wikipedia says the films were shot at the hotel, Historic Hotels only lists them, so a second source is needed).
 - Rejected: Amanjena Marrakech (Sex and the City 2; Booking page amanjena.html exists but Commons has no photo of the hotel); Palace Hotel Broken Hill (Priscilla; Booking page shows no reservations possible); Hotel Cleveland (no scene shot at the hotel for Superman 2025).
 - Link audit (indexes 60-64): The Pierre, Lotte New York Palace, The Drake Chicago, The Don CeSar, The Taj Mahal Palace Mumbai — all OK.
+
+## 2026-12-19 (scheduled run)
+- Added The Gritti Palace, a Luxury Collection Hotel, Venice (Everyone Says I Love You 1996) — photo Didier Descouens, CC BY-SA 4.0 (7360 px facade on the Grand Canal). Film link confirmed by Wikipedia, Italy for Movies and Italy Logue; history from Wikipedia; exact Booking.com page (gritti-palace.html, title "The Gritti Palace, a Luxury Collection Hotel, Venice") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The Gritti Palace (new). 0 hotels still lack an article. Guide: none (no new topic with 3+ hotels; Venice has only two).
+- Pending: unchanged (Alvear Palace still needs a second source; searched again, none found).
+- Rejected: Juvet Landscape Hotel, Valldal (Ex Machina, Succession; film link solid but no Booking.com page found).
+- Link audit (indexes 65-69): Le Bristol Paris, Mandarin Oriental Bangkok, Salish Lodge & Spa, The Langham London, Hotel New Otani Tokyo — all OK.
