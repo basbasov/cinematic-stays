@@ -1767,6 +1767,23 @@ const HOTELS = [
     photoCredit: "CEphoto, Uwe Aranas (Wikimedia Commons, CC BY-SA 3.0)",
     photoGradient: "linear-gradient(135deg,#c9a24b,#6b4a1e)",
   },
+  {
+    id: "gritti-palace-venice",
+    name: "The Gritti Palace, a Luxury Collection Hotel, Venice",
+    city: "Venice",
+    cityEmoji: "🛶",
+    country: "Italy",
+    genre: "Comedy",
+    genreEmoji: "😂",
+    era: "1990s",
+    movies: ["Everyone Says I Love You"],
+    scene: "In Woody Allen's musical comedy Everyone Says I Love You (1996), the Venice scenes take place at the Gritti Palace, where Allen's character falls for Julia Roberts' character. The hotel looks out over the Grand Canal.",
+    story: "The palace was redesigned in Venetian Gothic style for the Pisani family in 1475 and became the private residence of Doge Andrea Gritti in 1525. It opened as a hotel in 1895 and took the name Gritti Palace Hotel in 1947. A major renovation ran from 2011 to 2013, and it is now part of Marriott's Luxury Collection.",
+    bookingUrl: "https://www.booking.com/hotel/it/gritti-palace.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/a/af/Palazzo_Pisani_Gritti_%28Venice%29.jpg",
+    photoCredit: "Didier Descouens (Wikimedia Commons, CC BY-SA 4.0)",
+    photoGradient: "linear-gradient(135deg,#2f6f8f,#17364a)",
+  },
 ];
 
 /* NOTES FOR LATER:
