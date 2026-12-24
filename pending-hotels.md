@@ -86,3 +86,16 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/ar/alvear-palace.html (opened and verified 2026-12-18, title "Alvear Palace Hotel - Leading Hotels of the World")
 - Sources: https://en.wikipedia.org/wiki/Alvear_Palace_Hotel ; https://www.historichotels.org/hotels-resorts/alvear-palace-hotel/history.php — a second source confirming filming at the hotel is still needed.
 - Photo: Commons "Hotelalvear.JPG" (Aleposta, CC BY-SA 4.0, 2304x3072), a clear exterior. Ready to use once the film link has a second source.
+
+## Hotel Sidi Driss, Matmata — Tunisia
+- Movies: Star Wars: A New Hope (1977, Lars homestead interiors), Attack of the Clones (2002).
+- Scene: the troglodyte courtyard hotel served as Luke Skywalker's childhood home.
+- Booking.com: https://www.booking.com/hotel/tn/sidi-idriss-matmatat-al-qadimal.html — NOT valid on 2026-12-23: redirects to search results (no direct Booking.com page). Re-check later.
+- Sources: https://www.atlasobscura.com/places/hotel-sidi-driss ; https://www.lonelyplanet.com/tunisia/matmata/attractions/hotel-sidi-driss/a/poi-sig/1595750/355680
+- Photo: Commons has "Hotel Sidi Driss-underground view only.jpg" (Neil Rickards, CC BY 2.0, 2400x1800) and several files by Habib M'henni (CC BY-SA 4.0).
+
+## Hotel Principe di Savoia, Milan — Italy
+- Movies: Somewhere (2010); Johnny and his daughter stay in a lavish suite here on a publicity trip to Milan.
+- Booking.com: https://www.booking.com/hotel/it/principe-di-savoia.html (opened and verified 2026-12-24, title "Hotel Principe Di Savoia - Dorchester Collection, Milan")
+- Sources: https://en.wikipedia.org/wiki/Somewhere_(film) ; https://airmail.news/arts-intel/venues/principe-di-savoia ; https://i-m-magazine.com/lifestyle/principe-di-savoia-presidential-suite/
+- Photo: no clear exterior of width 1000 or more. Commons "8320MilanoHotelPrincipeSavoia.JPG" (Geobia, CC BY-SA 3.0) is only 800x600; "Hotel Principe di Savoia.jpg" (Marco Del Torchio 95, CC BY 3.0) shows only the entrance door.
