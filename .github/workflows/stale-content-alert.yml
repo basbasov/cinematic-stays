@@ -1,0 +1,38 @@
+# Alerts you (GitHub emails the issue) when the daily hotel task has stopped producing commits.
+# The daily task publishes to the "staging" branch by hand-made commits; if it silently stops
+# (Mac asleep, GitHub signed out in Chrome, ...) nothing new reaches staging and nothing gets deployed.
+name: Stale content alert
+on:
+  schedule:
+    - cron: "20 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: staging
+          fetch-depth: 200
+      - name: Check last human commit on staging
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST=$(git log --format='%ct %an' | grep -v ' daily-publish$' | head -1 | cut -d' ' -f1)
+          AGE=$(( $(date +%s) - LAST ))
+          HOURS=$(( AGE / 3600 ))
+          echo "Last non-bot commit on staging: $HOURS hours ago"
+          OPEN=$(gh issue list --state open --search "Daily task stalled in:title" --json number --jq '.[].number')
+          if [ "$AGE" -gt 129600 ]; then
+            if [ -z "$OPEN" ]; then
+              printf '@basbasov nothing new has reached the staging branch for %s hours, so nothing new is being deployed.\n\nLikely causes: the Mac was asleep or off at 08:07, the Claude app was closed, or GitHub is signed out in the Chrome that Claude uses. Open Scheduled in the Claude app, check the latest runs, and sign in to GitHub in Chrome if needed. Work the task could not publish is saved as unpublished-*.patch or pending-publish-* in the Cinematic Stays folder.\n' "$HOURS" > body.md
+              gh issue create --assignee basbasov --title "Daily task stalled: no new content for $HOURS hours" --body-file body.md
+            else
+              echo "Stall issue already open."
+            fi
+          else
+            for n in $OPEN; do gh issue close "$n" --comment "Content is flowing again (last commit $HOURS hours ago)."; done
+          fi
