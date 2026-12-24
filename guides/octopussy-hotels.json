@@ -1,0 +1,26 @@
+{
+  "type": "movie",
+  "title": "Octopussy Hotels: Where It Was Filmed",
+  "description": "Two real Udaipur hotels from the 1983 Bond film Octopussy: the Taj Lake Palace and Shiv Niwas Palace, both open to guests today.",
+  "h1": "Octopussy hotels: where it was filmed",
+  "intro": "Roger Moore's 1983 Bond film Octopussy was shot in Udaipur, Rajasthan, with the Maharana's blessing. Two of the palaces it used on Lake Pichola are working hotels today.",
+  "hotels": [
+    {
+      "id": "taj-lake-palace-udaipur",
+      "note": "The white marble palace on Jag Niwas island is the home of the title character, played by Maud Adams. Guests reach it by a private boat from a dock near the City Palace."
+    },
+    {
+      "id": "shiv-niwas-palace-udaipur",
+      "note": "Part of the City Palace complex, this former royal guesthouse is where Bond stays in the film. Hunting Bond says the royal suite used as his room and the pool area were both filmed."
+    }
+  ],
+  "outro": "Both hotels look onto Lake Pichola, so one trip to Udaipur can take in the two. Other Octopussy locations, such as the Monsoon Palace, are sights rather than hotels.",
+  "updated": "2026-12-21",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Palace",
+    "https://en.wikipedia.org/wiki/Shiv_Niwas_Palace",
+    "https://www.historyhit.com/locations/taj-lake-palace/",
+    "https://huntingbond.com/shiv-niwas-palace-udaipur/",
+    "https://whatculture.com/film/20-things-you-didn-t-know-about-octopussy-1983"
+  ]
+}

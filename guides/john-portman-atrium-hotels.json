@@ -1,0 +1,30 @@
+{
+  "type": "list",
+  "title": "John Portman Atrium Hotels From Famous Films",
+  "description": "Three hotels by architect John Portman that starred on screen, in San Francisco, Los Angeles and Atlanta, and all open to guests.",
+  "h1": "3 John Portman atrium hotels you have seen in films",
+  "intro": "Glass elevators, giant atriums and curving balconies: architect John Portman designed hotels that filmmakers found hard to resist. These three are real places where you can stay.",
+  "hotels": [
+    {
+      "id": "hyatt-regency-san-francisco",
+      "note": "Its atrium, designed by John Portman & Associates, is the lobby of the Glass Tower in The Towering Inferno (1974) and returns in High Anxiety (1977)."
+    },
+    {
+      "id": "westin-bonaventure-los-angeles",
+      "note": "The glass elevators of this Portman landmark carry a horseback chase in True Lies (1994) and also appear in In the Line of Fire (1993)."
+    },
+    {
+      "id": "atlanta-marriott-marquis",
+      "note": "Portman's Atlanta atrium stands in for the Capitol's tribute quarters in The Hunger Games: Catching Fire (2013)."
+    }
+  ],
+  "outro": "The three span a disaster epic, an action comedy and a science fiction saga. Pick your film, then look up from the lobby floor.",
+  "updated": "2026-12-24",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hyatt_Regency_San_Francisco",
+    "https://en.wikipedia.org/wiki/Westin_Bonaventure_Hotel",
+    "https://en.wikipedia.org/wiki/Atlanta_Marriott_Marquis",
+    "https://movie-locations.com/movies/t/True-Lies.php",
+    "https://movie-locations.com/movies/h/Hunger-Games-Catching-Fire.php"
+  ]
+}
