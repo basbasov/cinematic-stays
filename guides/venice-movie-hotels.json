@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "Venice Movie Hotels You Can Book",
+  "description": "Three real Venice hotels seen on screen: the Danieli, the Gritti Palace and the Excelsior on the Lido. Find the films and book a stay.",
+  "h1": "Venice movie hotels you can book",
+  "intro": "Venice has played itself, and sometimes somewhere else, in many films. These three hotels appear on screen and still welcome guests.",
+  "hotels": [
+    {
+      "id": "hotel-danieli-venice",
+      "note": "The Gothic palazzo near St Mark's was used for extensive filming of The Tourist (2010), with Johnny Depp and Angelina Jolie."
+    },
+    {
+      "id": "gritti-palace-venice",
+      "note": "Woody Allen shot several scenes of Everyone Says I Love You (1996) at this Grand Canal palazzo. Michelangelo Antonioni also filmed Identification of a Woman (1982) here."
+    },
+    {
+      "id": "hotel-excelsior-venice-lido",
+      "note": "The hotel's Stucchi Room stands in for a Long Island restaurant in Once Upon a Time in America (1984)."
+    }
+  ],
+  "outro": "The Danieli and the Gritti are in the heart of Venice, while the Excelsior sits across the lagoon on the Lido. A boat trip links a city stay with a beach stay.",
+  "updated": "2026-12-22",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hotel_Danieli",
+    "https://en.wikipedia.org/wiki/Palazzo_Pisani_Gritti",
+    "https://www.movie-locations.com/movies/o/Once-Upon-A-Time-In-America.php",
+    "https://www.visitlido.it/en/?p=5046"
+  ]
+}

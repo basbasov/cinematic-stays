@@ -41,3 +41,6 @@ Each hotel can have a short SEO article at /hotels/<id>, written in `articles/<i
 
 ## Guides
 `guides/<slug>.json` (type "movie" or "list") become pages at /guides/<slug>, plus the /guides index. `node tools/build-pages.js` builds them together with the hotel pages and sitemap. The daily task writes one new guide per run.
+
+## How the daily task publishes
+The daily task publishes to staging with the GitHub contents API, using the token in `.github-token` from a github.com tab in Chrome. That works even when GitHub is signed out in Chrome.

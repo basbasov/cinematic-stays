@@ -388,3 +388,45 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: unchanged (Alvear Palace still needs a second source; searched again, none found).
 - Rejected: Juvet Landscape Hotel, Valldal (Ex Machina, Succession; film link solid but no Booking.com page found).
 - Link audit (indexes 65-69): Le Bristol Paris, Mandarin Oriental Bangkok, Salish Lodge & Spa, The Langham London, Hotel New Otani Tokyo — all OK.
+
+## 2026-12-20 (scheduled run)
+- Added The Culver Hotel, Culver City, Los Angeles (Last Action Hero 1993; Wikipedia also lists Stuart Little 2, The Wonder Years and other shows) — photo PopCultureGeek.com, CC BY 2.0 (1600x1200 exterior). Film link confirmed by Wikipedia, set-jetter and filmoblivion; history from Wikipedia and the LA Conservancy; exact Booking.com page (the-culver.html, title "The Culver Hotel, Los Angeles") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: The Culver Hotel (new). 0 hotels still lack an article. Guide: none (Los Angeles guide already exists; no new topic).
+- Pending: unchanged.
+- Rejected: Villa d'Este Cernobbio (only The Pleasure Garden 1925 on Wikipedia, already rejected earlier); Mayflower Hotel DC and Algonquin New York (no documented film scenes found); Armani Hotel Dubai (no film link).
+- Link audit (indexes 53-57): Hilton London Hyde Park, Esplanade Zagreb, Fairmont San Francisco, The Royal Hawaiian, Le Meurice — all OK.
+
+## 2026-12-21 (scheduled run)
+- Added Shiv Niwas Palace, Udaipur (Octopussy 1983; Bond's hotel, royal suite and pool area) — photo Jakub Hałun, CC BY-SA 4.0. Confirmed by Wikipedia, Hunting Bond, Outlook Traveller and WhatCulture; exact Booking.com page (shiv-niwas-palace.html, title "Shiv Niwas Palace by HRH Group of Hotels") opened and verified.
+- Added Omni Shoreham Hotel, Washington DC (No Way Out 1987, the inaugural-ball party where Farrell meets Susan) — photo Jürgen Matern, CC BY-SA 3.0. Confirmed by Wikipedia, Movie Tourist, IMDb locations and Historic Hotels of America; exact Booking.com page (omni-shoreham.html, title "Omni Shoreham Hotel Washington DC") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written: Shiv Niwas Palace, Omni Shoreham (new). 0 hotels still lack an article.
+- Guide written: "Octopussy Hotels: Where It Was Filmed" (Taj Lake Palace, Shiv Niwas Palace).
+- Pending: unchanged.
+- Rejected: La Fonda on the Plaza, Santa Fe (Ride the Pink Horse 1947 per Wikipedia and Historic Hotels, but no exact Booking.com hotel page slug found); El Rancho Hotel, Gallup (many westerns, but no exact Booking.com hotel page slug found, only city listings).
+- Link audit (indexes 58-62): InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin, The Pierre, Lotte New York Palace, The Drake Chicago — all OK.
+
+## 2026-12-22 (scheduled run)
+- Added Hotel Excelsior Venice Lido Resort (Once Upon a Time in America 1984; Stucchi Room restaurant scene) — photo Florian Fuchs, CC BY-SA 3.0. Confirmed by movie-locations.com, visitlido.it, Forbes Travel Guide and italia.it; exact Booking.com page (venicelidoresortvenice.html, title "Hotel Excelsior Venice") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Carried over the unpublished 12-20 and 12-21 work (The Culver Hotel, Shiv Niwas Palace, Omni Shoreham); Booking pages and photo URLs re-checked today.
+- Articles written: Hotel Excelsior (new). 0 hotels still lack an article. Guide written: "Venice Movie Hotels You Can Book" (Danieli, Gritti Palace, Excelsior).
+- Pending: unchanged.
+- Rejected: Grand Hotel Mackinac Island (no Booking.com hotel page found); Sun Valley Lodge (only a combined "Sun Valley Resort" Booking page); Hotel degli Orafi and Hotel Sidi Driss not pursued (Orafi already in the log as rejected for a single source; several good sources now exist, worth reconsidering).
+- Link audit (indexes 12-16): Chateau Marmont, The Stanley Hotel, The Peabody Memphis, Willard InterContinental, Hotel Monteleone — all OK.
+
+## 2026-12-23 (scheduled run)
+- Added Hotel degli Orafi, Florence (A Room with a View 1985) — photo Sailko, CC BY 3.0. Confirmed by Visit Tuscany, movie-locations.com and Hello; exact Booking.com page (hoteldegliorafi.html, title "Hotel degli Orafi, Florence") opened and verified. Supabase url is empty, so no admin.html step needed.
+- Carried over the unpublished 12-20 to 12-22 work (The Culver Hotel, Shiv Niwas Palace, Omni Shoreham, Hotel Excelsior); Booking pages re-checked today.
+- Articles written: Hotel degli Orafi (new). 0 hotels still lack an article. Guide: none new today.
+- Pending: added Hotel Sidi Driss, Matmata (no direct Booking.com page).
+- Link audit (indexes 68-72): The Langham London, Hotel New Otani Tokyo, The Dolder Grand, Hilton Chicago, Fairmont Copley Plaza — all OK.
+
+## 2026-12-24 (scheduled run)
+- Added Hyatt Regency San Francisco (The Towering Inferno, High Anxiety, Time After Time) — photo sailko, CC BY-SA 3.0. Confirmed by Wikipedia and movie-locations.com; exact Booking.com page (hyatt-regency-san-francisco.html) opened and verified.
+- Added The Westin Bonaventure, Los Angeles (True Lies, In the Line of Fire) — photo Dietmar Rabich, CC BY-SA 4.0. Confirmed by Wikipedia, movie-locations.com and iamnotastalker.com; exact Booking.com page (the-westin-bonaventure.html) opened and verified.
+- Added Atlanta Marriott Marquis (The Hunger Games: Catching Fire and Mockingjay – Part 1) — photo Connor.carey, CC BY-SA 3.0. Confirmed by Wikipedia and movie-locations.com; exact Booking.com page (atlanta-marriott-marquis.html) opened and verified.
+- Added Four Seasons Hotel George V Paris (French Kiss) — photo Claus, Public Domain. Confirmed by Wikipedia and reveal.world; exact Booking.com page (four-seasons-george-v-paris.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all four (0 hotels lack one). Guide written: "John Portman Atrium Hotels From Famous Films".
+- Pending: added Hotel Principe di Savoia, Milan (Somewhere; no usable exterior photo) and Hotel Sidi Driss, Matmata (Star Wars; no direct Booking.com page).
+- Rejected: none beyond the above.
+- Link audit (indexes 73-77): Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace, The Midland Morecambe, Cliveden House — all OK.
+- Publish: not done by the scheduled run (GitHub signed out in both browsers; git push blocked with 403). Files saved in pending-publish-2026-12-24/ in the project folder.
