@@ -1,0 +1,39 @@
+{
+  "type": "list",
+  "title": "Seaside Movie Hotels in Europe You Can Book",
+  "description": "Five real seaside hotels in Europe seen on film and TV, from Monsieur Hulot's beach to Cannes, the Costa Brava and England.",
+  "h1": "Seaside movie hotels in Europe you can book",
+  "intro": "Some of the best screen hotels come with a sea view. These five stand by the water in France, Spain and England, and each has a film or TV story to tell.",
+  "hotels": [
+    {
+      "id": "hotel-de-la-plage-saint-marc",
+      "note": "Jacques Tati's Monsieur Hulot's Holiday (1953) is centred on this beach hotel. Outdoor filming took place in Saint-Marc in 1951."
+    },
+    {
+      "id": "carlton-cannes",
+      "note": "On the Croisette, the Carlton was a central location in Hitchcock's To Catch a Thief. Large parts of French Kiss (1995) were also filmed in and around it."
+    },
+    {
+      "id": "hostal-de-la-gavina-sagaro",
+      "note": "This Costa Brava hotel appears in the second season of The Night Manager. It stands in for a gun club in Medellín."
+    },
+    {
+      "id": "burgh-island-hotel",
+      "note": "The Art Deco hotel sits on a tidal island in Devon. Several scenes of the BBC's Nemesis (1987) were shot in the hotel, and the island appears in Poirot's Evil Under the Sun."
+    },
+    {
+      "id": "midland-hotel-morecambe",
+      "note": "The Art Deco hotel on the Morecambe seafront appears in the Poirot episode Double Sin. It also features in the 1960 film The Entertainer."
+    }
+  ],
+  "outro": "Seaside hotels can be seasonal or tide-dependent, so check opening dates and travel times before you book.",
+  "updated": "2026-12-25",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saint-Marc-sur-Mer",
+    "https://en.wikipedia.org/wiki/Carlton_Cannes_Hotel",
+    "https://www.atlasofwonders.com/2026/01/where-was-the-night-manager-filmed.html",
+    "https://www.yahoo.com/entertainment/tv/articles/where-night-manager-filmed-extraordinary-130805059.html",
+    "https://en.wikipedia.org/wiki/Burgh_Island_Hotel",
+    "https://en.wikipedia.org/wiki/Midland_Hotel,_Morecambe"
+  ]
+}
