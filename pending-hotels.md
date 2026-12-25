@@ -99,3 +99,9 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/it/principe-di-savoia.html (opened and verified 2026-12-24, title "Hotel Principe Di Savoia - Dorchester Collection, Milan")
 - Sources: https://en.wikipedia.org/wiki/Somewhere_(film) ; https://airmail.news/arts-intel/venues/principe-di-savoia ; https://i-m-magazine.com/lifestyle/principe-di-savoia-presidential-suite/
 - Photo: no clear exterior of width 1000 or more. Commons "8320MilanoHotelPrincipeSavoia.JPG" (Geobia, CC BY-SA 3.0) is only 800x600; "Hotel Principe di Savoia.jpg" (Marco Del Torchio 95, CC BY 3.0) shows only the entrance door.
+
+## Le Sirenuse, Positano — Italy
+- Movies: Only You (1994); the pool and hotel scenes where Faith meets Billy Zane's character.
+- Booking.com: https://www.booking.com/hotel/it/le-sirenuse.html (opened and verified 2026-12-25, title "Le Sirenuse, Positano")
+- Sources: https://en.wikipedia.org/wiki/Only_You_(1994_film) ; https://www.italylogue.com/accommodation/hotels-in-italy-where-movies-were-filmed
+- Photo: no photo of the hotel found on Commons.
