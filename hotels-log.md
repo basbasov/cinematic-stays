@@ -430,3 +430,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Rejected: none beyond the above.
 - Link audit (indexes 73-77): Fairmont Hotel Vancouver, San Domenico Palace, Rambagh Palace, The Midland Morecambe, Cliveden House — all OK.
 - Publish: not done by the scheduled run (GitHub signed out in both browsers; git push blocked with 403). Files saved in pending-publish-2026-12-24/ in the project folder.
+
+## 2026-12-25 (scheduled run)
+- Added Relais Bourgondisch Cruyce, Bruges (In Bruges 2008) — photo Dennis G. Jarvis, CC BY-SA 2.0. Confirmed by movie-locations.com, almostginger.com and the hotel's site; exact Booking.com page (cruyce.html, title "Relais Bourgondisch Cruyce, Bruges") opened and verified.
+- Added Best Western Hôtel de la Plage, Saint-Marc-sur-Mer (Monsieur Hulot's Holiday 1953) — photo Demeester, CC BY-SA 3.0. Confirmed by Wikipedia and Saint-Nazaire tourism; exact Booking.com page (de-la-plage-saint-nazaire.html) opened and verified.
+- Added Hostal de la Gavina, S'Agaró (The Night Manager season 2) — photo Beatriz Vidal, CC BY-SA 4.0. Confirmed by Atlas of Wonders and The Independent (via Yahoo); exact Booking.com page (hostal-de-la-gavina.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all three (0 hotels lack one). Guide written: "Seaside Movie Hotels in Europe You Can Book".
+- Pending: added Le Sirenuse, Positano (no hotel photo found on Commons).
+- Rejected: Casa Pestagua, Cartagena (The Night Manager season 2; no direct Booking.com page found); The Brown Hotel, Louisville (only Commons photo found is 750 px wide; film link not checked).
+- Link audit (indexes 35-39): Plaza Athénée, Jumeirah Zabeel Saray, Hotel Sacher Wien, Burgh Island Hotel, Rosewood Schloss Fuschl — all OK.
