@@ -1,0 +1,34 @@
+{
+  "type": "list",
+  "title": "Swiss Movie Hotels You Can Book",
+  "description": "Four real Swiss hotels seen on film, from The Return of the Pink Panther in Gstaad to Youth in Davos and Clouds of Sils Maria.",
+  "h1": "Swiss movie hotels you can book",
+  "intro": "Switzerland's grand hotels look ready for the camera. These four, in Gstaad, Zurich, Davos and Sils Maria, each appear in a film.",
+  "hotels": [
+    {
+      "id": "gstaad-palace",
+      "note": "The exterior of this castle-like hotel appears in The Return of the Pink Panther (1975), with Peter Sellers as Inspector Clouseau. Roman Polanski also began shooting The Palace here in 2022."
+    },
+    {
+      "id": "dolder-grand-zurich",
+      "note": "Scenes from The Girl with the Dragon Tattoo (2011) were shot at this hillside hotel above Zurich."
+    },
+    {
+      "id": "berghotel-schatzalp-davos",
+      "note": "Paolo Sorrentino's Youth (2015) was filmed at the Schatzalp in Davos, as well as at a hotel in Flims."
+    },
+    {
+      "id": "hotel-waldhaus-sils",
+      "note": "Olivier Assayas filmed scenes of Clouds of Sils Maria (2014) at this family-run hotel in the Engadine."
+    }
+  ],
+  "outro": "Mountain hotels often follow ski and summer seasons, so check opening dates before you book.",
+  "updated": "2026-12-26",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gstaad_Palace",
+    "https://www.myswitzerland.com/en-us/experiences/cities-culture/listicles/switzerland-sets-the-stage-for-great-cinema/",
+    "https://www.srf.ch/kultur/film-serien/film-serien-hollywood-macht-urlaub-in-den-schweizer-bergen",
+    "https://thefilmverdict.com/location-flashback-dolder-grand-hotel-zurich-switzerland/",
+    "https://www.indebergen.nl/weblog/5862-engadin-filmlocatie-van-clouds-of-sils-maria/"
+  ]
+}
