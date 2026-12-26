@@ -99,3 +99,23 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/it/principe-di-savoia.html (opened and verified 2026-12-24, title "Hotel Principe Di Savoia - Dorchester Collection, Milan")
 - Sources: https://en.wikipedia.org/wiki/Somewhere_(film) ; https://airmail.news/arts-intel/venues/principe-di-savoia ; https://i-m-magazine.com/lifestyle/principe-di-savoia-presidential-suite/
 - Photo: no clear exterior of width 1000 or more. Commons "8320MilanoHotelPrincipeSavoia.JPG" (Geobia, CC BY-SA 3.0) is only 800x600; "Hotel Principe di Savoia.jpg" (Marco Del Torchio 95, CC BY 3.0) shows only the entrance door.
+
+## Le Sirenuse, Positano — Italy
+- Movies: Only You (1994); the pool and hotel scenes where Faith meets Billy Zane's character.
+- Booking.com: https://www.booking.com/hotel/it/le-sirenuse.html (opened and verified 2026-12-25, title "Le Sirenuse, Positano")
+- Sources: https://en.wikipedia.org/wiki/Only_You_(1994_film) ; https://www.italylogue.com/accommodation/hotels-in-italy-where-movies-were-filmed
+- Photo: no photo of the hotel found on Commons.
+
+## Las Hadas by Brisas, Manzanillo — Mexico
+- Movies: 10 (1979, Blake Edwards; Bo Derek, Dudley Moore).
+- Scene: the white Moorish-style resort is the setting of the film's beach holiday.
+- Booking.com: https://www.booking.com/hotel/mx/las-hadas-golf-resort-and-marina.html (opened and verified 2026-12-26, title "Las Hadas by Brisas, Manzanillo")
+- Sources: https://www.sceen-it.com/sceen/4292/10/Las-Hadas-by-Brisas-Manzanillo ; https://banderasnews.com/0811/to-manzanillo.htm
+- Photo: Commons "Manzanillo 50.jpg" (D Guisinger, CC BY 2.0, 2560x1707, described as "Las Hadas Marina") shows white hillside buildings that may not all be the hotel; "Vista 1 Las Hadas.JPG" (Yaomautzin Ohtokani Olvera Lara, CC BY-SA 3.0) is a distant view. Needs a human check.
+
+## RAAS Devigarh, Udaipur — India
+- Movies: Eklavya: The Royal Guard (2007), set and extensively shot at Devigarh.
+- Scene: the hilltop fort palace is the royal seat in the film.
+- Booking.com: https://www.booking.com/hotel/in/raas-devigarh.html (opened and verified 2026-12-26, title "RAAS Devigarh, Udaipur")
+- Sources: https://en.wikipedia.org/wiki/Devigarh ; https://esamskriti.com/a/Rajasthan/Devi-Garh.aspx
+- Photo: no photo of the hotel found on Commons.
