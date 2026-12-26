@@ -1988,6 +1988,57 @@ const HOTELS = [
     photoCredit: "Beatriz Vidal (Wikimedia Commons, CC BY-SA 4.0)",
     photoGradient: "linear-gradient(135deg,#f2cc8f,#3d7ea6)"
   },
+  {
+    id: "emirates-palace-abu-dhabi",
+    name: "Emirates Palace Mandarin Oriental, Abu Dhabi",
+    city: "Abu Dhabi",
+    cityEmoji: "🕌",
+    country: "United Arab Emirates",
+    genre: "Action",
+    genreEmoji: "💥",
+    era: "2010s",
+    movies: ["Furious 7"],
+    scene: "In Furious 7 (2015), Dom Toretto's team heads to Abu Dhabi and settles into Emirates Palace, where the cast walks down the hotel's grand front steps in evening wear.",
+    story: "The palace-style hotel on the Abu Dhabi seafront opened in 2005 and was designed by the architecture firm WATG. Kempinski ran it until the start of 2020, and Mandarin Oriental has operated it since.",
+    bookingUrl: "https://www.booking.com/hotel/ae/emirates-palace.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/3/36/Emirates_Palace.jpg",
+    photoCredit: "Chris Down (Wikimedia Commons, CC BY 4.0)",
+    photoGradient: "linear-gradient(135deg,#e9c46a,#9c6b30)"
+  },
+  {
+    id: "safari-inn-burbank",
+    name: "Safari Inn, a Coast Hotel",
+    city: "Burbank",
+    cityEmoji: "🌴",
+    country: "United States",
+    genre: "Crime",
+    genreEmoji: "🕵️",
+    era: "1990s",
+    movies: ["True Romance", "Apollo 13"],
+    scene: "In True Romance (1993), Clarence and Alabama hide out at this Burbank motel. It returns in Apollo 13 (1995) as the Florida motel where Marilyn Lovell stays before the launch.",
+    story: "The motor inn on West Olive Avenue dates from 1955 and is known for its neon sign. It has been a filming location for television as well as cinema over the decades.",
+    bookingUrl: "https://www.booking.com/hotel/us/safari-inn.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/1/14/Safari_Inn_%28Burbank%29.JPG",
+    photoCredit: "Cbl62 (Wikimedia Commons, CC BY-SA 3.0)",
+    photoGradient: "linear-gradient(135deg,#f4a261,#2a6f77)"
+  },
+  {
+    id: "hotel-waldhaus-sils",
+    name: "Hotel Waldhaus Sils",
+    city: "Sils Maria",
+    cityEmoji: "🏔️",
+    country: "Switzerland",
+    genre: "Drama",
+    genreEmoji: "🎭",
+    era: "2010s",
+    movies: ["Clouds of Sils Maria"],
+    scene: "Olivier Assayas filmed scenes of Clouds of Sils Maria (2014), starring Juliette Binoche and Kristen Stewart, at this grand hotel above the village of Sils Maria.",
+    story: "Josef and Amalie Giger opened the hotel in June 1908, in a building designed by architect Karl Koller. The same family has owned and run it ever since.",
+    bookingUrl: "https://www.booking.com/hotel/ch/waldhaussilsmaria.html",
+    photo: "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sils_Waldhaus.JPG",
+    photoCredit: "Paebi (Wikimedia Commons, CC BY-SA 4.0)",
+    photoGradient: "linear-gradient(135deg,#a8c5a0,#35604f)"
+  },
 ];
 
 /* NOTES FOR LATER:
