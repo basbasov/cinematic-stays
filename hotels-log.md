@@ -439,3 +439,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Le Sirenuse, Positano (no hotel photo found on Commons).
 - Rejected: Casa Pestagua, Cartagena (The Night Manager season 2; no direct Booking.com page found); The Brown Hotel, Louisville (only Commons photo found is 750 px wide; film link not checked).
 - Link audit (indexes 35-39): Plaza Athénée, Jumeirah Zabeel Saray, Hotel Sacher Wien, Burgh Island Hotel, Rosewood Schloss Fuschl — all OK.
+
+## 2026-12-26 (scheduled run)
+- Added Emirates Palace Mandarin Oriental, Abu Dhabi (Furious 7) — photo Chris Down, CC BY 4.0. Confirmed by movie-locations.com, The National and Wikipedia; exact Booking.com page (emirates-palace.html) opened and verified.
+- Added Safari Inn, a Coast Hotel, Burbank (True Romance, Apollo 13) — photo Cbl62, CC BY-SA 3.0. Confirmed by movie-locations.com, I Am Not a Stalker and Visit Burbank; exact Booking.com page (safari-inn.html, title "Safari Inn Burbank-Universal, a Coast Hotel") opened and verified.
+- Added Hotel Waldhaus Sils, Sils Maria (Clouds of Sils Maria 2014) — photo Paebi, CC BY-SA 4.0. Confirmed by indebergen.nl and MySwitzerland; exact Booking.com page (waldhaussilsmaria.html) opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all three (0 hotels lack one). Guide written: "Swiss Movie Hotels You Can Book".
+- Pending: added Las Hadas by Brisas, Manzanillo (photo not clearly the hotel) and RAAS Devigarh, Udaipur (no Commons photo).
+- Rejected: Cristallo, Cortina (The Pink Panther; closed for renovation, Mandarin Oriental reopening expected early 2027).
+- Link audit (indexes 105-109): Hotel degli Orafi, Hyatt Regency San Francisco, The Westin Bonaventure, Atlanta Marriott Marquis, Four Seasons George V — all OK.
