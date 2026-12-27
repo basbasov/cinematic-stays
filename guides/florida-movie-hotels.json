@@ -1,0 +1,34 @@
+{
+  "type": "list",
+  "title": "Florida Movie Hotels You Can Book",
+  "description": "Four real Florida hotels seen on screen, from South Beach and Coral Gables to the pink palace on St. Pete Beach. Film facts for each.",
+  "h1": "Florida movie hotels you can book",
+  "intro": "Florida's hotels have played holiday hideaways, comedy backdrops and scenes of crime. These four real places, from Miami to the Gulf coast, can all be booked.",
+  "hotels": [
+    {
+      "id": "cardozo-hotel-miami-beach",
+      "note": "Frank Sinatra's character runs this Ocean Drive hotel in A Hole in the Head (1959). It is also where Ted stays in There's Something About Mary (1998)."
+    },
+    {
+      "id": "fontainebleau-miami",
+      "note": "The curved Miami Beach landmark appears in Goldfinger (1964), where Jill Masterson meets her fate. It also appears in The Bellboy and The Bodyguard."
+    },
+    {
+      "id": "miami-biltmore-coral-gables",
+      "note": "The Coral Gables landmark has been a setting for Bad Boys and the series Miami Vice."
+    },
+    {
+      "id": "don-cesar-st-pete-beach",
+      "note": "The pink hotel on the Gulf coast was used for Once Upon a Time in America and Robert Altman's H.E.A.L.T.H. Part of The Infiltrator (2016) was filmed on its rooftop balcony."
+    }
+  ],
+  "outro": "Three of these are around Miami, while the Don CeSar is across the state on the Gulf side, so plan your route before booking.",
+  "updated": "2026-12-27",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach",
+    "https://en.wikipedia.org/wiki/Don_CeSar_Hotel",
+    "https://en.wikipedia.org/wiki/Miami_Biltmore_Hotel",
+    "https://www.movie-locations.com/movies/h/Hole-In-The-Head.php",
+    "https://www.local10.com/entertainment/movies/south-florida-theres-something-about-mary-20-years-later"
+  ]
+}
