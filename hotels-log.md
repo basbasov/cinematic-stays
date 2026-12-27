@@ -448,3 +448,15 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Las Hadas by Brisas, Manzanillo (photo not clearly the hotel) and RAAS Devigarh, Udaipur (no Commons photo).
 - Rejected: Cristallo, Cortina (The Pink Panther; closed for renovation, Mandarin Oriental reopening expected early 2027).
 - Link audit (indexes 105-109): Hotel degli Orafi, Hyatt Regency San Francisco, The Westin Bonaventure, Atlanta Marriott Marquis, Four Seasons George V — all OK.
+
+## 2026-12-27 (scheduled run)
+- Added Alvear Palace Hotel, Buenos Aires (Il Gaucho; The Things of Love, Part II) — from pending; second source found (Ohlalá). Photo Aleposta, CC BY-SA 4.0.
+- Added Oakley Court, Windsor (The Rocky Horror Picture Show; Hammer films; Murder by Death) — photo Maypm, CC BY-SA 4.0.
+- Added Ilikai Hotel & Luxury Suites, Honolulu (Hawaii Five-O) — photo DestinationFearFan, CC BY-SA 4.0.
+- Added Cardozo South Beach, Miami Beach (There's Something About Mary; A Hole in the Head) — photo Visitor7, CC BY-SA 3.0.
+- Added Cheong Fatt Tze - The Blue Mansion, Penang (Crazy Rich Asians; Indochine) — photo Holly Cheng, CC BY-SA 3.0.
+- All five Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all five (0 hotels lack one). Guide written: "Florida Movie Hotels You Can Book".
+- Pending: Alvear Palace removed (now added); no new pending entries.
+- Rejected: none.
+- Link audit (indexes 65-69): Le Bristol Paris, Mandarin Oriental Bangkok, Salish Lodge & Spa, The Langham London, Hotel New Otani Tokyo — all OK.
