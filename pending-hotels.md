@@ -113,3 +113,38 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/in/raas-devigarh.html (opened and verified 2026-12-26, title "RAAS Devigarh, Udaipur")
 - Sources: https://en.wikipedia.org/wiki/Devigarh ; https://esamskriti.com/a/Rajasthan/Devi-Garh.aspx
 - Photo: no photo of the hotel found on Commons.
+
+## The St. Regis Bora Bora Resort, Bora Bora — French Polynesia
+- Movies: Couples Retreat (2009)
+- Scene: The resort is the film's primary location.
+- Booking.com: https://www.booking.com/hotel/pf/the-st-regis-bora-bora-resort.html (opened and verified 2026-12-28)
+- Sources: https://en.wikipedia.org/wiki/Couples_Retreat ; https://www.travelpulse.com/news/destinations/bora-bora-to-be-setting-for-new-universal-film
+- Photo: none found on Wikimedia Commons.
+
+## The Westin Resort, Costa Navarino — Greece
+- Movies: Before Midnight (2013)
+- Scene: The resort hosts the film's hotel scenes.
+- Booking.com: https://www.booking.com/hotel/gr/the-westin-resort-costa-navarino.html (opened and verified 2026-12-28)
+- Sources: https://happytowander.com/before-midnight-film ; https://www.lonelyplanet.com/articles/greece-shot-on-location
+- Photo: only "Westin Costa Navarino http-lexlegis.blogspot.com - panoramio.jpg" (stathop, CC BY-SA 3.0), a grounds view rather than a clear exterior.
+
+## Pulitzer Amsterdam, Amsterdam — Netherlands
+- Movies: Ocean's Twelve (2004)
+- Scene: The team checks in at the hotel.
+- Booking.com: https://www.booking.com/hotel/nl/pulitzer.html (opened and verified 2026-12-28)
+- Sources: https://en.wikipedia.org/wiki/Ocean%27s_Twelve ; https://almostginger.com/?p=18106
+- Photo: "Amsterdam - Prinsengracht 323.JPG" (Rudolphous, CC BY-SA 3.0 nl) shows only the entrance; "Hotel Pulitzer, overzicht - Amsterdam - 20020166 - RCE.jpg" (Gerard Dukker, CC BY-SA 4.0) is a black-and-white canal view.
+
+## Hotel Continental, Tangier — Morocco
+- Movies: The Sheltering Sky (1990)
+- Scene: The film was partly shot at the hotel.
+- Booking.com: no direct Booking.com page (checked 2026-12-28; redirected to search).
+- Sources: https://en.wikipedia.org/wiki/Hotel_Continental_(Tangier) ; https://fodors.fodors.com/world/africa-and-middle-east/morocco/tangier-and-the-mediterranean/hotels/reviews/hotel-continental-587118
+- Photo: "Hotel Continental, Tánger, Marruecos, 2015-12-11, DD 25.JPG" (Diego Delso, CC BY-SA 4.0).
+
+## The Palace of the Lost City, Sun City — South Africa
+- Movies: Blended (2014)
+- Scene: The resort hotel is a setting of the family holiday.
+- Booking.com: no direct Booking.com page (checked 2026-12-28; redirected to search).
+- Sources: https://karryon.com.au/?p=196388 ; https://en.wikipedia.org/wiki/Blended_(film)
+- Photo: not checked.
