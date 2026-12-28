@@ -460,3 +460,15 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: Alvear Palace removed (now added); no new pending entries.
 - Rejected: none.
 - Link audit (indexes 65-69): Le Bristol Paris, Mandarin Oriental Bangkok, Salish Lodge & Spa, The Langham London, Hotel New Otani Tokyo — all OK.
+
+## 2026-12-28 (scheduled run)
+- Added Historic Plaza Hotel, Las Vegas, New Mexico (No Country for Old Men, Longmire) — photo KeanoManu, CC BY-SA 4.0.
+- Added Grand Hotel Excelsior Vittoria, Sorrento (Avanti!) — photo Gizm07, CC BY-SA 3.0.
+- Added Hôtel Barrière Le Normandy, Deauville (A Man and a Woman) — photo Zairon, CC BY-SA 4.0.
+- Added Hotel Le Negresco, Nice (Magic in the Moonlight) — photo Zairon, CC BY-SA 4.0.
+- Added Fairmont Olympic Hotel, Seattle (House of Games, Black Widow, Disclosure) — photo Joe Mabel, CC BY-SA 3.0.
+- All five exact Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all five (0 hotels lack one). Guide written: "French Riviera Movie Hotels You Can Book".
+- Pending (see pending-hotels.md): St. Regis Bora Bora, Westin Costa Navarino, Pulitzer Amsterdam (photo); Hotel Continental Tangier, Palace of the Lost City (no direct Booking.com page).
+- Rejected: Walkabout Creek Hotel, McKinlay (no Booking.com hotel page found); The Inn at Whitewell (no Booking.com hotel page found); Mena House, Giza for The Spy Who Loved Me (film link disputed).
+- Link audit (indexes 116-120): Alvear Palace, Oakley Court, Ilikai, Cardozo, Cheong Fatt Tze Blue Mansion — all OK.
