@@ -472,3 +472,14 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending (see pending-hotels.md): St. Regis Bora Bora, Westin Costa Navarino, Pulitzer Amsterdam (photo); Hotel Continental Tangier, Palace of the Lost City (no direct Booking.com page).
 - Rejected: Walkabout Creek Hotel, McKinlay (no Booking.com hotel page found); The Inn at Whitewell (no Booking.com hotel page found); Mena House, Giza for The Spy Who Loved Me (film link disputed).
 - Link audit (indexes 116-120): Alvear Palace, Oakley Court, Ilikai, Cardozo, Cheong Fatt Tze Blue Mansion — all OK.
+
+## 2026-12-30 (scheduled run)
+- Added The Crown at Wells (Hot Fuzz) — photo Rodw, CC BY-SA 3.0.
+- Added Circus Circus Hotel, Casino & Theme Park, Las Vegas (Diamonds Are Forever) — photo Luiz Eduardo Bettega, CC BY-SA 3.0.
+- Added The Oberoi Udaivilas, Udaipur (Yeh Jawaani Hai Deewani) — photo tommy, CC BY-SA 2.0.
+- Added The Headland Hotel and Spa, Newquay (The Witches) — photo Nilfanion, CC BY-SA 3.0.
+- All four exact Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all four (0 hotels lack one). Guide written: "Las Vegas Movie Hotels You Can Book".
+- Pending: added Inn at Perry Cabin (no Commons photo) and The Palace Hotel, Broken Hill (Booking page redirects to search).
+- Rejected: none beyond the above.
+- Link audit (indexes 56-60): The Royal Hawaiian, Le Meurice, InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin, The Pierre — all OK.
