@@ -148,3 +148,17 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: no direct Booking.com page (checked 2026-12-28; redirected to search).
 - Sources: https://karryon.com.au/?p=196388 ; https://en.wikipedia.org/wiki/Blended_(film)
 - Photo: not checked.
+
+## Inn at Perry Cabin, St. Michaels — USA
+- Movies: Wedding Crashers (2005), wedding reception.
+- Scene: the reception was filmed on the inn's point above the Miles River.
+- Booking.com: https://www.booking.com/hotel/us/the-inn-at-perry-cabin.html (opened and verified 2026-12-30, title "Inn at Perry Cabin, Saint Michaels")
+- Sources: https://en.wikipedia.org/wiki/Inn_at_Perry_Cabin ; https://www.innatperrycabin.com/faqs/
+- Photo: none found on Wikimedia Commons.
+
+## The Palace Hotel, Broken Hill — Australia
+- Movies: The Adventures of Priscilla, Queen of the Desert (1994).
+- Scene: many of the Broken Hill scenes were filmed among the hotel's murals.
+- Booking.com: https://www.booking.com/hotel/au/the-palace-broken-hill.html — NOT valid on 2026-12-30: redirects to search results (no direct Booking.com page). Re-check later.
+- Sources: https://en.wikipedia.org/wiki/Palace_Hotel,_Broken_Hill ; https://www.visitnsw.com/node/89126
+- Photo: not checked yet.
