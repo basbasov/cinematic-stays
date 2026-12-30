@@ -1,0 +1,33 @@
+{
+  "type": "list",
+  "title": "Las Vegas Movie Hotels You Can Book",
+  "description": "Four Las Vegas resorts with real film roles, from James Bond and Ocean's Eleven to The Hangover, with notes on what was shot at each.",
+  "h1": "Las Vegas movie hotels you can book",
+  "intro": "Las Vegas has played itself on screen for decades, and several of its resorts are still taking bookings. These four have a clear film story, from a 1970s Bond adventure to a modern heist and a very bad morning after.",
+  "hotels": [
+    {
+      "id": "circus-circus-las-vegas",
+      "note": "Diamonds Are Forever (1971) shot scenes on the Carnival Midway, where Tiffany Case plays a water balloon game while Bond watches from above."
+    },
+    {
+      "id": "westgate-las-vegas",
+      "note": "Then called the International, the hotel stood in for the Whyte House in Diamonds Are Forever, with an extra tower added to the picture."
+    },
+    {
+      "id": "bellagio-vegas",
+      "note": "Bellagio is one of the three casinos targeted in Ocean's Eleven (2001), and the cast stayed there during filming."
+    },
+    {
+      "id": "caesars-palace",
+      "note": "Most of The Hangover (2009) was shot on location here, including the lobby, pools and roof, though the wrecked suite was built on a soundstage."
+    }
+  ],
+  "outro": "Big Strip resorts change their attractions and games over time, so check what is still open before you plan a visit around a particular scene.",
+  "updated": "2026-12-30",
+  "sources": [
+    "https://www.movie-locations.com/movies/d/Diamonds-Are-Forever.php",
+    "https://en.wikipedia.org/wiki/Circus_Circus_Las_Vegas",
+    "https://en.wikipedia.org/wiki/Ocean%27s_Eleven",
+    "https://en.wikipedia.org/wiki/The_Hangover"
+  ]
+}
