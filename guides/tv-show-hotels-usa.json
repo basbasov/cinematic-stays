@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "TV Show Hotels in the US You Can Book",
+  "description": "Three real American hotels seen on television: the Bewitched hotel in Salem, the Twin Peaks lodge and the Hawaii Five-O tower in Waikiki.",
+  "h1": "3 TV show hotels in the US you can book",
+  "intro": "Some hotels become famous one episode at a time. These three have a documented place in well-known television series and still take reservations.",
+  "hotels": [
+    {
+      "id": "hawthorne-hotel-salem",
+      "note": "The Bewitched cast and crew stayed here in 1970 while filming in Salem, and some interiors were shot inside, notably at the lobby elevators."
+    },
+    {
+      "id": "salish-lodge-snoqualmie",
+      "note": "Its exterior above Snoqualmie Falls stands in for the Great Northern Hotel in Twin Peaks, while the interiors were filmed elsewhere."
+    },
+    {
+      "id": "ilikai-hotel-waikiki",
+      "note": "The Hawaii Five-O opening titles show Jack Lord on the Ilikai's penthouse balcony, and the 2010 remake reused the idea with Alex O'Loughlin."
+    }
+  ],
+  "outro": "Pick New England for autumn in Salem, the Pacific Northwest for waterfall views or Waikiki for a beach holiday. Check which spaces are open to visitors before you go.",
+  "updated": "2026-12-31",
+  "sources": [
+    "https://hawthornehotel.com/the-hawthorne/history",
+    "https://libguides.salemstate.edu/home/archives/blog/The-Hawthorne-Hotel",
+    "https://uk.hotels.com/magazine/hotels-on-screen-twin-peaks",
+    "https://en.wikipedia.org/wiki/Ilikai_Hotel_%26_Luxury_Suites"
+  ]
+}
