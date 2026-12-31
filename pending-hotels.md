@@ -162,3 +162,17 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/au/the-palace-broken-hill.html — NOT valid on 2026-12-30: redirects to search results (no direct Booking.com page). Re-check later.
 - Sources: https://en.wikipedia.org/wiki/Palace_Hotel,_Broken_Hill ; https://www.visitnsw.com/node/89126
 - Photo: not checked yet.
+
+## London Marriott Hotel Grosvenor Square, London — United Kingdom
+- Movies: Friends (1998, "The One with Ross's Wedding"), exterior scenes with Joey and Chandler.
+- Scene: Joey and Chandler stay at the hotel during the London trip.
+- Booking.com: https://www.booking.com/hotel/gb/london-marriott-grosvenor-square.html (opened and verified 2026-12-31)
+- Sources: https://en.wikipedia.org/wiki/The_One_with_Ross%27_Wedding ; https://www.marriott.com/en-gb/hotels/londt-london-marriott-hotel-grosvenor-square/overview/
+- Photo: no photo of the hotel found on Wikimedia Commons.
+
+## Jagat Niwas Palace, Udaipur — India
+- Movies: The Best Exotic Marigold Hotel (2011), rooftop restaurant scene.
+- Scene: the hotel's rooftop restaurant appears as a restaurant in Udaipur.
+- Booking.com: https://www.booking.com/hotel/in/jagat-niwas-palace.html (opened and verified 2026-12-31)
+- Sources: https://www.movie-locations.com/movies/b/Best-Exotic-Marigold-Hotel.php ; https://citizen-femme.com/2025/08/14/guide-to-udaipur-india/ (second source to be read in full)
+- Photo: none found on Wikimedia Commons.
