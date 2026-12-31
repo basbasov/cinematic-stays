@@ -2277,6 +2277,83 @@ const HOTELS = [
     photoCredit: "Nilfanion (Wikimedia Commons, CC BY-SA 3.0)",
     photoGradient: "linear-gradient(135deg,#7fb6c9,#8b3a2f)"
   },
+  {
+    "id": "hawthorne-hotel-salem",
+    "name": "The Hawthorne Hotel",
+    "city": "Salem",
+    "cityEmoji": "🧹",
+    "country": "United States",
+    "genre": "Comedy",
+    "genreEmoji": "😂",
+    "era": "1970s",
+    "movies": [
+      "Bewitched",
+      "Joy"
+    ],
+    "scene": "The cast of Bewitched stayed here in June 1970 while filming the Salem episodes, and the lobby elevator appears on screen. Parts of Joy (2015) were also shot inside the hotel.",
+    "story": "The townspeople of Salem helped pay for the hotel by buying stock in it, and it opened in July 1925. It is named after the author Nathaniel Hawthorne, who was born in Salem.",
+    "bookingUrl": "https://www.booking.com/hotel/us/hawthorne.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Hawthorne_Hotel_-_Salem,_MA.jpg",
+    "photoCredit": "Upstateherd (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#b5654a,#5b3a6e)"
+  },
+  {
+    "id": "de-leurope-amsterdam",
+    "name": "De L’Europe Amsterdam",
+    "city": "Amsterdam",
+    "cityEmoji": "🚲",
+    "country": "Netherlands",
+    "genre": "Thriller",
+    "genreEmoji": "🔍",
+    "era": "1940s",
+    "movies": [
+      "Foreign Correspondent"
+    ],
+    "scene": "Alfred Hitchcock used the hotel, then called Hotel de l'Europe, as a location for his spy thriller Foreign Correspondent (1940), shortly before the Second World War reached the city.",
+    "story": "The building by Willem Hamer Jr. opened in the 1890s where the Amstel meets the Rokin canal, on a site that had held an inn since the 17th century. It became a national monument in 2001.",
+    "bookingUrl": "https://www.booking.com/hotel/nl/leurope.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Amsterdam_-_Hotel_de_Leurope.JPG",
+    "photoCredit": "A. Bakker (Wikimedia Commons, CC BY 3.0)",
+    "photoGradient": "linear-gradient(135deg,#c2705a,#33506b)"
+  },
+  {
+    "id": "jekyll-island-club-resort",
+    "name": "Jekyll Island Club Resort",
+    "city": "Jekyll Island",
+    "cityEmoji": "🌳",
+    "country": "United States",
+    "genre": "Drama",
+    "genreEmoji": "🎭",
+    "era": "2000s",
+    "movies": [
+      "The Legend of Bagger Vance"
+    ],
+    "scene": "Robert Redford's crew filmed The Legend of Bagger Vance (2000) here, including a dance on the riverfront lawn and a scene at a bar built for the film, which still serves guests.",
+    "story": "The clubhouse opened in January 1888 as a winter retreat for some of America's wealthiest families. The historic district was named a National Historic Landmark in 1978, and the buildings were later restored as a resort hotel.",
+    "bookingUrl": "https://www.booking.com/hotel/us/jekyll-island.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jekyll_Island_Club_Hotel.jpg",
+    "photoCredit": "Jim Tippett (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#c9a75c,#4f6b45)"
+  },
+  {
+    "id": "american-hotel-amsterdam",
+    "name": "Clayton Hotel Amsterdam American",
+    "city": "Amsterdam",
+    "cityEmoji": "🚲",
+    "country": "Netherlands",
+    "genre": "Romance",
+    "genreEmoji": "💕",
+    "era": "2010s",
+    "movies": [
+      "The Fault in Our Stars"
+    ],
+    "scene": "The hotel's Art Nouveau exterior on Leidseplein appears in The Fault in Our Stars (2014) as the place where Hazel and Augustus stay during their trip to Amsterdam.",
+    "story": "The present building went up from 1900 to 1902 to designs by W. Kromhout and H.G. Jansen, replacing an earlier American Hotel of 1882. Its Café Américain is a well-known Amsterdam meeting place.",
+    "bookingUrl": "https://www.booking.com/hotel/nl/clayton-hotel-amsterdam-american.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/American_hotel_amsterdam_4.jpg",
+    "photoCredit": "Jvhertum (Wikimedia Commons, CC BY-SA 3.0)",
+    "photoGradient": "linear-gradient(135deg,#d9b46a,#7a4b36)"
+  }
 ];
 
 /* NOTES FOR LATER:
