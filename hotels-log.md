@@ -483,3 +483,14 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added Inn at Perry Cabin (no Commons photo) and The Palace Hotel, Broken Hill (Booking page redirects to search).
 - Rejected: none beyond the above.
 - Link audit (indexes 56-60): The Royal Hawaiian, Le Meurice, InterContinental Paris Le Grand, Hotel Adlon Kempinski Berlin, The Pierre — all OK.
+
+## 2026-12-31 (scheduled run)
+- Added The Hawthorne Hotel, Salem (Bewitched; Joy) — photo Upstateherd, CC BY-SA 4.0.
+- Added De L’Europe Amsterdam (Foreign Correspondent) — photo A. Bakker, CC BY 3.0.
+- Added Jekyll Island Club Resort (The Legend of Bagger Vance) — photo Jim Tippett, CC BY-SA 4.0.
+- Added Clayton Hotel Amsterdam American (The Fault in Our Stars, exterior) — photo Jvhertum, CC BY-SA 3.0.
+- All four exact Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all four (0 hotels lack one). Guide written: "TV Show Hotels in the US You Can Book".
+- Pending: added London Marriott Grosvenor Square (no hotel photo found on Commons) and Jagat Niwas Palace, Udaipur (no Commons photo).
+- Rejected: Mohonk Mountain House and Ravla Khempur (no Booking.com hotel page found through search); Hotel Grande Bretagne, Athens (The Two Faces of January used an Istanbul building as the Athens hotel).
+- Link audit (indexes 5-9): Hotel del Coronado, Park Hyatt Tokyo, Fairmont Banff Springs, Chateau Frontenac — OK. Timberline Lodge FAILED twice: redirects to search results (URL carries closed_msg). data.js not changed.
