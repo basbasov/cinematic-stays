@@ -2353,6 +2353,103 @@ const HOTELS = [
     "photo": "https://upload.wikimedia.org/wikipedia/commons/7/72/American_hotel_amsterdam_4.jpg",
     "photoCredit": "Jvhertum (Wikimedia Commons, CC BY-SA 3.0)",
     "photoGradient": "linear-gradient(135deg,#d9b46a,#7a4b36)"
+  },
+  {
+    "id": "blackstone-hotel-chicago",
+    "name": "The Blackstone, Autograph Collection",
+    "city": "Chicago",
+    "cityEmoji": "🌆",
+    "country": "United States",
+    "genre": "Crime",
+    "genreEmoji": "🕵️",
+    "era": "1980s",
+    "movies": [
+      "The Untouchables",
+      "The Color of Money"
+    ],
+    "scene": "The Blackstone hosts the banquet where Al Capone attacks a guest with a baseball bat in The Untouchables (1987). In The Color of Money (1986), Tom Cruise's character stays here before a pool tournament.",
+    "story": "The hotel opened in 1910 to a design by architect Benjamin Marshall. Party power brokers meeting in its \"smoke-filled room\" helped settle Warren G. Harding's 1920 nomination, and a major restoration reopened the hotel in 2008.",
+    "bookingUrl": "https://www.booking.com/hotel/us/the-blackstone-a-renaissance.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Blackstone_Hotel_2011.jpg",
+    "photoCredit": "Beyond My Ken (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#b5654a,#5a2f2a)"
+  },
+  {
+    "id": "atlantis-the-palm-dubai",
+    "name": "Atlantis, The Palm",
+    "city": "Dubai",
+    "cityEmoji": "🏙️",
+    "country": "United Arab Emirates",
+    "genre": "Comedy",
+    "genreEmoji": "😂",
+    "era": "2010s",
+    "movies": [
+      "Happy New Year"
+    ],
+    "scene": "The Bollywood heist comedy Happy New Year (2014), starring Shah Rukh Khan and Deepika Padukone, is set at Atlantis and was shot extensively at the resort.",
+    "story": "Atlantis opened on 24 September 2008 at the apex of the Palm Jumeirah and was the first resort built on the island. Its design draws on the myth of Atlantis with Arabian touches.",
+    "bookingUrl": "https://www.booking.com/hotel/ae/atlantis-the-palm.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Atlantis_The_Palm_on_8_May_2008_Pict_1.jpg",
+    "photoCredit": "Imre Solt (Wikimedia Commons, CC BY-SA 3.0)",
+    "photoGradient": "linear-gradient(135deg,#e8a08a,#2f7f9a)"
+  },
+  {
+    "id": "old-swan-hotel-harrogate",
+    "name": "Old Swan Hotel",
+    "city": "Harrogate",
+    "cityEmoji": "🌿",
+    "country": "United Kingdom",
+    "genre": "Drama",
+    "genreEmoji": "🎞️",
+    "era": "1970s",
+    "movies": [
+      "Agatha"
+    ],
+    "scene": "Agatha (1979), with Vanessa Redgrave and Dustin Hoffman, was filmed at the hotel where Agatha Christie was found during her 1926 disappearance.",
+    "story": "There has been hospitality on the site since at least 1777, when it was the Swan Inn. It later became a spa hotel known as the Hydro and took its present name in the mid-1950s.",
+    "bookingUrl": "https://www.booking.com/hotel/gb/theoldswanhotel.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/8/82/The_Old_Swan.jpg",
+    "photoCredit": "Jooniur (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#8fae6b,#3f5a3a)"
+  },
+  {
+    "id": "wynn-las-vegas",
+    "name": "Wynn Las Vegas",
+    "city": "Las Vegas",
+    "cityEmoji": "🎰",
+    "country": "United States",
+    "genre": "Comedy",
+    "genreEmoji": "😂",
+    "era": "2010s",
+    "movies": [
+      "Paul Blart: Mall Cop 2"
+    ],
+    "scene": "Paul Blart: Mall Cop 2 (2015) sends Kevin James's security guard to a convention at Wynn, where he takes on an art heist. It was the first commercial film shot at the resort.",
+    "story": "Wynn Las Vegas opened on April 28, 2005, on the site of the old Desert Inn, which developer Steve Wynn bought in 2000. It has more than 2,700 rooms.",
+    "bookingUrl": "https://www.booking.com/hotel/us/wynn-las-vegas-boulevard.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Las_Vegas_Wynn_P4220706.jpg",
+    "photoCredit": "Alexander Migl (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#c79a54,#5a3a2c)"
+  },
+  {
+    "id": "st-regis-new-york",
+    "name": "The St. Regis New York",
+    "city": "New York",
+    "cityEmoji": "🗽",
+    "country": "United States",
+    "genre": "Comedy",
+    "genreEmoji": "😂",
+    "era": "2000s",
+    "movies": [
+      "The Devil Wears Prada",
+      "Taxi Driver"
+    ],
+    "scene": "In The Devil Wears Prada (2006), the hotel's King Cole Bar is where Andy is handed the unpublished Harry Potter manuscript. The St. Regis is also where Travis Bickle picks up his final fare in Taxi Driver (1976).",
+    "story": "John Jacob Astor IV developed the hotel, which opened on September 4, 1904, to designs by Trowbridge & Livingston. It became a New York City landmark in 1988.",
+    "bookingUrl": "https://www.booking.com/hotel/us/st-regis-new-york.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/5_Av_Mar_2021_29.jpg",
+    "photoCredit": "Epicgenius (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#a8a29a,#3d4a66)"
   }
 ];
 
