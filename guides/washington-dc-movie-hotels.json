@@ -1,0 +1,19 @@
+{
+  "type": "list",
+  "title": "Washington DC Movie Hotels You Can Book",
+  "description": "Three Washington, DC hotels seen in Minority Report, The Godfather Part II and No Way Out. Where each film used them and how to stay.",
+  "h1": "Washington DC movie hotels you can really book",
+  "intro": "Washington's grand hotels have played their part on screen as well as in the city's political life. These three appear in well-known films and can all be booked.",
+  "hotels": [
+    {"id": "willard-intercontinental-dc", "note": "Steven Spielberg shot the finale of Minority Report here in summer 2001, with Tom Cruise and Max von Sydow in the Willard Room. Scenes were also filmed in Peacock Alley and the kitchen."},
+    {"id": "hotel-washington-dc", "note": "The roof terrace appears in The Godfather Part II and in Wonder Woman 1984. The hotel opened in April 1918 to designs by Carrère and Hastings."},
+    {"id": "omni-shoreham-washington-dc", "note": "In No Way Out (1987), Kevin Costner's Tom Farrell first meets Sean Young's Susan Atwell at an inaugural ball here. The hotel held Franklin D. Roosevelt's first inaugural ball in March 1933."}
+  ],
+  "outro": "Two of the three are close to the White House, while the Omni Shoreham sits further north beside Rock Creek Park. Pick your base by the film you love, or by the part of the city you want to explore.",
+  "updated": "2027-01-02",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Willard_InterContinental_Washington",
+    "https://en.wikipedia.org/wiki/Hotel_Washington_(Washington,_D.C.)",
+    "https://en.wikipedia.org/wiki/Omni_Shoreham"
+  ]
+}
