@@ -2450,6 +2450,44 @@ const HOTELS = [
     "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4a/5_Av_Mar_2021_29.jpg",
     "photoCredit": "Epicgenius (Wikimedia Commons, CC BY-SA 4.0)",
     "photoGradient": "linear-gradient(135deg,#a8a29a,#3d4a66)"
+  },
+  {
+    "id": "hotel-gabrielli-venice",
+    "name": "Hotel Gabrielli",
+    "city": "Venice",
+    "cityEmoji": "🛶",
+    "country": "Italy",
+    "genre": "Thriller",
+    "genreEmoji": "🔪",
+    "era": "1970s",
+    "movies": [
+      "Don't Look Now"
+    ],
+    "scene": "In Nicolas Roeg's Don't Look Now (1973), the Gabrielli supplies the lobby and exteriors of the Europa Hotel, where John and Laura Baxter, played by Donald Sutherland and Julie Christie, stay in Venice. The interior of the film's hotel is a second Venice hotel, the Bauer.",
+    "story": "The hotel occupies a 14th-century palazzo on the Riva degli Schiavoni and has been in the care of the Perkhofer family since 1856. Franz Kafka was among its guests, and it reopened as a five-star hotel in August 2025 after an extensive renovation.",
+    "bookingUrl": "https://www.booking.com/hotel/it/hotelgabriellisandwirthvenice.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Venice%2C_Castello%2C_Riva_degli_Schiavoni%2C_H._Gabrieli_1.jpg",
+    "photoCredit": "Armin Kleiner (Wikimedia Commons, CC BY-SA 4.0)",
+    "photoGradient": "linear-gradient(135deg,#c98a6b,#5a4e6f)"
+  },
+  {
+    "id": "british-colonial-nassau",
+    "name": "British Colonial Nassau",
+    "city": "Nassau",
+    "cityEmoji": "🏝️",
+    "country": "Bahamas",
+    "genre": "Action",
+    "genreEmoji": "💥",
+    "era": "1980s",
+    "movies": [
+      "Never Say Never Again"
+    ],
+    "scene": "In Never Say Never Again (1983), Sean Connery's James Bond stays at this harbourfront hotel, where Fatima Blush, played by Barbara Carrera, water-skis up to the pier to reach him. The pier was built for the film and the hotel kept it.",
+    "story": "Henry Flagler opened the first Colonial Hotel here in 1901, and after a fire in 1922 the New Colonial opened in January 1924. Sir Harry Oakes bought it in 1937 and renamed it British Colonial.",
+    "bookingUrl": "https://www.booking.com/hotel/bs/british-colonial-hilton-nassau.html",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Hilton_Nassau.jpg",
+    "photoCredit": "Mike Miley (Wikimedia Commons, CC BY-SA 2.0)",
+    "photoGradient": "linear-gradient(135deg,#7fc8c0,#2f5f8a)"
   }
 ];
 
