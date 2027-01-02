@@ -1,0 +1,29 @@
+{
+  "type": "list",
+  "title": "Chicago Movie Hotels You Can Book",
+  "description": "Three Chicago hotels with real film roles, from The Untouchables and Risky Business to Home Alone 2, with notes on what was shot at each.",
+  "h1": "Chicago movie hotels you can book",
+  "intro": "Chicago's grand old hotels have played gangster banquet rooms, first meetings and even New York penthouses. These three have a clear film story and you can still stay in them.",
+  "hotels": [
+    {
+      "id": "blackstone-hotel-chicago",
+      "note": "The Untouchables (1987) stages Al Capone's violent banquet here, and The Color of Money (1986) has Tom Cruise's character staying at the hotel."
+    },
+    {
+      "id": "the-drake-chicago",
+      "note": "In Risky Business (1983), Joel meets Lana in the Drake's Palm Court, and the hotel also appears in My Best Friend's Wedding."
+    },
+    {
+      "id": "hilton-chicago",
+      "note": "Kevin's New York suite in Home Alone 2 was really filmed here, in the hotel that opened in 1927 as the Stevens."
+    }
+  ],
+  "outro": "Film rooms are often used for private events, so ask at the front desk before you go looking for a particular scene.",
+  "updated": "2027-01-01",
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_Blackstone_Hotel",
+    "https://en.wikipedia.org/wiki/Drake_Hotel_(Chicago)",
+    "https://www.movie-locations.com/movies/r/Risky-Business.php",
+    "https://www.chicagohistory.org/home-alone-2-new-york-via-chicago/"
+  ]
+}

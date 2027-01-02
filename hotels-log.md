@@ -494,3 +494,15 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: added London Marriott Grosvenor Square (no hotel photo found on Commons) and Jagat Niwas Palace, Udaipur (no Commons photo).
 - Rejected: Mohonk Mountain House and Ravla Khempur (no Booking.com hotel page found through search); Hotel Grande Bretagne, Athens (The Two Faces of January used an Istanbul building as the Athens hotel).
 - Link audit (indexes 5-9): Hotel del Coronado, Park Hyatt Tokyo, Fairmont Banff Springs, Chateau Frontenac — OK. Timberline Lodge FAILED twice: redirects to search results (URL carries closed_msg). data.js not changed.
+
+## 2027-01-01 (scheduled run)
+- Added The Blackstone, Chicago (The Untouchables, The Color of Money) — photo Beyond My Ken, CC BY-SA 4.0.
+- Added Atlantis, The Palm, Dubai (Happy New Year) — photo Imre Solt, CC BY-SA 3.0.
+- Added Old Swan Hotel, Harrogate (Agatha) — photo Jooniur, CC BY-SA 4.0.
+- Added Wynn Las Vegas (Paul Blart: Mall Cop 2) — photo Alexander Migl, CC BY-SA 4.0.
+- Added The St. Regis New York (The Devil Wears Prada, Taxi Driver) — photo Epicgenius, CC BY-SA 4.0.
+- All five exact Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for all five (0 hotels lack one). Guide written: "Chicago Movie Hotels You Can Book".
+- Pending: no new entries.
+- Rejected: none.
+- Link audit (indexes 5-9): Hotel del Coronado, Park Hyatt Tokyo, Fairmont Banff Springs, Chateau Frontenac — OK. Timberline Lodge FAILED (redirects to search results). data.js not changed for it.
