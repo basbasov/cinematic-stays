@@ -506,3 +506,12 @@ Rejected: San Domenico Palace Taormina (White Lotus S2) — no hotel photo on Co
 - Pending: no new entries.
 - Rejected: none.
 - Link audit (indexes 5-9): Hotel del Coronado, Park Hyatt Tokyo, Fairmont Banff Springs, Chateau Frontenac — OK. Timberline Lodge FAILED (redirects to search results). data.js not changed for it.
+
+## 2027-01-02 (scheduled run)
+- Added Hotel Gabrielli, Venice (Don't Look Now) — photo Armin Kleiner, CC BY-SA 4.0.
+- Added British Colonial Nassau (Never Say Never Again) — photo Mike Miley, CC BY-SA 2.0.
+- Both exact Booking.com pages opened and verified. Supabase url is empty, so no admin.html step needed.
+- Articles written for both (0 hotels lack one). Guide written: "Washington DC Movie Hotels You Can Book".
+- Pending: The Memory at On On Hotel, Phuket; Khaolak Orchid Beach Resort (no Commons photo).
+- Rejected: Waldhaus Flims, Youth (closed since August 2023, reopening planned May 2027 - recheck after it reopens; candidate photo "Waldhaus Südfront.jpg", Adrian Michael, CC BY 3.0); Hotel Union Geiranger, The Wave (sources conflict on which hotel is filmed); The Columns, New Orleans, Pretty Baby (film subject unsuitable for the site).
+- Link audit (indexes 10-14): Biltmore Los Angeles, Hollywood Roosevelt, Chateau Marmont, The Stanley, Peabody Memphis — all OK.
