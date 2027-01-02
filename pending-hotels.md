@@ -176,3 +176,17 @@ Hotels whose film link and exact Booking.com page are verified but whose photo l
 - Booking.com: https://www.booking.com/hotel/in/jagat-niwas-palace.html (opened and verified 2026-12-31)
 - Sources: https://www.movie-locations.com/movies/b/Best-Exotic-Marigold-Hotel.php ; https://citizen-femme.com/2025/08/14/guide-to-udaipur-india/ (second source to be read in full)
 - Photo: none found on Wikimedia Commons.
+
+## The Memory at On On Hotel, Phuket — Thailand
+- Movies: The Beach (2000).
+- Scene: the hotel stands in for the shabby Khao San Road hostel where Richard, played by Leonardo DiCaprio, stays.
+- Booking.com: https://www.booking.com/hotel/th/the-memory-at-on-on.html (opened and verified 2027-01-02)
+- Sources: https://www.movie-locations.com/movies/b/Beach.php ; https://www.scmp.com/magazines/post-magazine/article/1249622/hot-spots-memory-phuket ; https://almostginger.com/?p=11325
+- Photo: none found on Wikimedia Commons.
+
+## Khaolak Orchid Beach Resort, Khao Lak — Thailand
+- Movies: The Impossible (2012).
+- Scene: the film was shot at the resort where the Belón family, whose story it tells, had stayed.
+- Booking.com: https://www.booking.com/hotel/th/khaolak-orchid-beach-resort.html (opened and verified 2027-01-02)
+- Sources: https://thenationalnews.com/arts/the-impossible-confronts-a-disaster-of-life-shattering-magnitude-1.563266 ; https://en.wikipedia.org/wiki/The_Impossible_(2012_film) ; https://thecinemaholic.com/where-the-impossible-2012-filmed
+- Photo: none found on Wikimedia Commons.
